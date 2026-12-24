@@ -154,6 +154,9 @@
 }
 
 .btn-dark-pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     padding: 12px 24px;
     border-radius: 50px;
     background: #141414;
@@ -216,8 +219,9 @@
 
 .addon-card h3 {
     font-family: 'Cormorant Garamond', serif;
-    font-size: 1.75rem;
+    font-size: clamp(1.45rem, 3.2vw, 1.75rem);
     font-weight: 600;
+    line-height: 1.2;
     color: var(--text-dark);
     margin-bottom: 18px;
 }
@@ -249,6 +253,8 @@
     text-transform: uppercase;
     letter-spacing: 0.08em;
     color: var(--gold);
+    white-space: nowrap;
+    flex-shrink: 0;
 }
 
 .addon-desc {
@@ -504,6 +510,10 @@
     order: initial;
   }
 
+  .service-body {
+    padding: 4px 2px;
+  }
+
   .addons-grid {
     grid-template-columns: 1fr;
   }
@@ -513,31 +523,127 @@
   }
 }
 
+@media (max-width: 768px) {
+  .section-padding {
+    padding: 56px 0;
+  }
+
+  .section-header {
+    margin: 0 auto 36px;
+  }
+
+  .collections-list {
+    gap: 24px;
+  }
+
+  .gear-strip {
+    padding: 52px 0;
+  }
+
+  .gear-header {
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 28px;
+  }
+
+  .eternal-cta-section {
+    padding: 56px 0;
+  }
+}
+
 @media (max-width: 576px) {
   .service-card {
-    padding: 18px;
+    padding: 16px;
+    border-radius: 14px;
+    gap: 18px;
+  }
+
+  .media-badge {
+    top: 10px;
+    left: 10px;
+    padding: 5px 10px;
+    font-size: 0.54rem;
+    max-width: calc(100% - 20px);
+  }
+
+  .price-pill,
+  .duration-pill {
+    font-size: 0.62rem;
+    padding: 5px 11px;
   }
 
   .service-features {
     grid-template-columns: 1fr;
+    gap: 8px;
   }
 
   .service-actions {
     flex-direction: column;
     align-items: stretch;
+    gap: 12px;
     text-align: center;
+  }
+
+  .addon-card {
+    padding: 24px 20px;
+  }
+
+  .addon-list li {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    padding: 12px 0;
+  }
+
+  .addon-stats {
+    gap: 8px;
+  }
+
+  .a-stat {
+    padding: 12px 8px;
+  }
+
+  .a-stat strong {
+    font-size: 1.3rem;
   }
 
   .gear-grid {
     grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .gear-box {
+    padding: 20px 18px;
+  }
+
+  .eternal-cta-card {
+    padding: 32px 20px;
   }
 
   .eternal-cta-actions {
     flex-direction: column;
+    gap: 12px;
   }
 
   .eternal-cta-actions a {
     width: 100%;
+    display: inline-flex;
+    align-items: center;
     justify-content: center;
+    text-align: center;
+    padding: 12px 16px;
+    font-size: 0.62rem;
+    letter-spacing: 0.08em;
+  }
+
+  .cta-office-meta {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .addon-stats {
+    grid-template-columns: 1fr;
   }
 }
