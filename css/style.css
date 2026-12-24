@@ -12,6 +12,15 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
+html::selection {
+    background-color: #d4af37;
+    color: #fff;
+}
+
 body,
 html {
     width: 100%;

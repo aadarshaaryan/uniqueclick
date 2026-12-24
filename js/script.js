@@ -265,6 +265,30 @@ if (btnMenuOpen && btnMenuClose && mobileMenu) {
     });
 }
 
+// ================= SCROLL WHEEL & TRACKPAD TO SWITCH VIDEOS =================
+let lastWheelTrigger = 0;
+const WHEEL_THRESHOLD = 25;
+const WHEEL_COOLDOWN_MS = 900;
+
+window.addEventListener('wheel', (e) => {
+    if (
+        body.classList.contains('intro-active') ||
+        (mobileMenu && mobileMenu.classList.contains('open'))
+    ) {
+        return;
+    }
+
+    e.preventDefault();
+
+    const now = Date.now();
+    if (isTransitioning || now - lastWheelTrigger < WHEEL_COOLDOWN_MS) return;
+    if (Math.abs(e.deltaY) < WHEEL_THRESHOLD) return;
+
+    lastWheelTrigger = now;
+    if (e.deltaY > 0) goToNextVideo();
+    else goToPrevVideo();
+}, { passive: false });
+
 // ================= SWIPE GESTURES (UP/DOWN & LEFT/RIGHT) =================
 let touchStartX = 0;
 let touchStartY = 0;

@@ -1,51 +1,11 @@
-// ================= NAVBAR SCROLL EFFECT =================
-const navbar = document.getElementById('navbar');
-
-window.addEventListener('scroll', () => {
-    if (!navbar) return;
-    if (window.scrollY > 50) {
-        navbar.classList.add('scrolled');
-    } else {
-        navbar.classList.remove('scrolled');
-    }
-});
-
-// ================= MOBILE HAMBURGER MENU =================
-const mobileMenu = document.getElementById('mobile-menu');
-const btnMenuOpen = document.getElementById('btn-menu-open');
-const btnMenuClose = document.getElementById('btn-menu-close');
-
-function openMobileMenu() {
-    if (!mobileMenu || !btnMenuOpen) return;
-    mobileMenu.classList.add('open');
-    mobileMenu.setAttribute('aria-hidden', 'false');
-    btnMenuOpen.setAttribute('aria-expanded', 'true');
-    document.body.classList.add('menu-open');
-}
-
-function closeMobileMenu() {
-    if (!mobileMenu || !btnMenuOpen) return;
-    mobileMenu.classList.remove('open');
-    mobileMenu.setAttribute('aria-hidden', 'true');
-    btnMenuOpen.setAttribute('aria-expanded', 'false');
-    document.body.classList.remove('menu-open');
-}
-
-if (btnMenuOpen) btnMenuOpen.addEventListener('click', openMobileMenu);
-if (btnMenuClose) btnMenuClose.addEventListener('click', closeMobileMenu);
-
-document.querySelectorAll('.mobile-nav-links a').forEach((link) => {
-    link.addEventListener('click', closeMobileMenu);
-});
-
+// ================= LIGHTBOX ESCAPE HANDLER =================
 document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') {
-        if (mobileMenu?.classList.contains('open')) closeMobileMenu();
-        if (lightboxModal?.classList.contains('open')) closeLightbox();
+    if (e.key === 'Escape' && lightboxModal?.classList.contains('open')) {
+        closeLightbox();
     }
 });
 
-// ================= OPTIMIZED PORTFOLIO JSON DATA =================
+// ================= PORTFOLIO DATA =================
 const SUB_CATEGORIES = [
     { key: 'all', label: 'ALL', icon: '✦' },
     { key: 'pre-wedding', label: 'PRE-WEDDING', icon: '' },
@@ -72,7 +32,7 @@ const PORTFOLIO_ITEMS = [
         location: 'Patna, Bihar',
         couple: 'Gaurav & Pallavi',
         title: 'Gaurav & Pallavi | Best Wedding Highlights 2023 | Tu Mileya | Unique Click |',
-        thumbnail: 'assets/portfolio/videos/gaurav-pallavi.jpg',
+        thumbnail: '../assets/portfolio/videos/gaurav-pallavi.jpg',
         youtubeId: 'oT6TandXgH4',
         description: '',
         sourceLabel: 'YouTube 4K'
@@ -86,7 +46,7 @@ const PORTFOLIO_ITEMS = [
         location: 'Patna, Bihar',
         couple: 'Namita & Ravi',
         title: 'Namita & Ravi Prakash || Wedding Highlights 2026 || Unique Click',
-        thumbnail: 'assets/portfolio/videos/namita-ravi.jpg',
+        thumbnail: '../assets/portfolio/videos/namita-ravi.jpg',
         youtubeId: '',
         description: '',
         sourceLabel: 'YouTube 4K'
@@ -100,7 +60,7 @@ const PORTFOLIO_ITEMS = [
         location: 'Patna, Bihar',
         couple: 'Nancy & Kartikey',
         title: 'Nancy & Kartikey | Wedding Highlights ❤️ | Beautiful Wedding Film | Unique Click',
-        thumbnail: 'assets/portfolio/videos/nancy-kartikey.jpg',
+        thumbnail: '../assets/portfolio/videos/nancy-kartikey.jpg',
         youtubeId: '',
         description: '',
         sourceLabel: 'YouTube 4K'
@@ -114,7 +74,7 @@ const PORTFOLIO_ITEMS = [
         location: 'Patna, Bihar',
         couple: 'Shivansh (1st Birthday)',
         title: 'Shivansh 1st Birthday Film || Unique Click ||',
-        thumbnail: 'assets/portfolio/videos/shivansh-birthday.jpg',
+        thumbnail: '../assets/portfolio/videos/shivansh-birthday.jpg',
         youtubeId: '',
         description: '',
         sourceLabel: 'YouTube 4K'
@@ -128,7 +88,7 @@ const PORTFOLIO_ITEMS = [
         location: 'Patna, Bihar',
         couple: 'Avyaan Nihit (1st Birthday)',
         title: '1st Birthday Film || Avyaan Nihit || Unique Click ||',
-        thumbnail: 'assets/portfolio/videos/avyaan-birthday.jpg',
+        thumbnail: '../assets/portfolio/videos/avyaan-birthday.jpg',
         youtubeId: '',
         description: '',
         sourceLabel: 'YouTube 4K'
@@ -142,7 +102,7 @@ const PORTFOLIO_ITEMS = [
         location: 'Scenic Landscapes, Bihar',
         couple: 'Aayushi & Kumar Kaushik',
         title: 'Pre-wedding Films || Aayushi & Kumar Kaushik || Unique Click',
-        thumbnail: 'assets/portfolio/videos/aayushi-kaushik.jpg',
+        thumbnail: '../assets/portfolio/videos/aayushi-kaushik.jpg',
         youtubeId: '',
         description: '',
         sourceLabel: 'YouTube 4K'
@@ -156,7 +116,7 @@ const PORTFOLIO_ITEMS = [
         location: 'Patna, Bihar',
         couple: 'Anthony Gomes & Anjila Gomes',
         title: '50th Wedding Anniversary (Golden Jubilee) || Anthony Gomes & Anjila Gomes || Unique Click Presents ||',
-        thumbnail: 'assets/portfolio/videos/anthony-anjila.jpg',
+        thumbnail: '../assets/portfolio/videos/anthony-anjila.jpg',
         youtubeId: '',
         description: '',
         sourceLabel: 'YouTube 4K'
@@ -170,7 +130,7 @@ const PORTFOLIO_ITEMS = [
         location: 'Patna, Bihar',
         couple: 'Prabha Jha & Ramanand Jha',
         title: '50th Wedding Anniversary || Prabha Jha & Ramanand Jha || Unique Click Presents ||',
-        thumbnail: 'assets/portfolio/videos/prabha-ramanand.jpg',
+        thumbnail: '../assets/portfolio/videos/prabha-ramanand.jpg',
         youtubeId: '',
         description: '',
         sourceLabel: 'YouTube 4K'
@@ -184,7 +144,7 @@ const PORTFOLIO_ITEMS = [
         location: 'Patna, Bihar',
         couple: 'Niraj & Rashmi',
         title: '25th Anniversary Film || Niraj & Rashmi || Production- Unique Click',
-        thumbnail: 'assets/portfolio/videos/niraj-rashmi.jpg',
+        thumbnail: '../assets/portfolio/videos/niraj-rashmi.jpg',
         youtubeId: '',
         description: '',
         sourceLabel: 'YouTube 4K'
@@ -198,7 +158,7 @@ const PORTFOLIO_ITEMS = [
         location: 'Patna, Bihar',
         couple: 'Shivangi',
         title: 'Mehndi Ceremony Highlights || Unique Click || Shivangi ||',
-        thumbnail: 'assets/portfolio/videos/shivangi-mehndi.jpg',
+        thumbnail: '../assets/portfolio/videos/shivangi-mehndi.jpg',
         youtubeId: '',
         description: '',
         sourceLabel: 'YouTube 4K'
@@ -212,7 +172,7 @@ const PORTFOLIO_ITEMS = [
         location: 'Patna, Bihar',
         couple: 'Royal Wedding',
         title: 'Wedding Highlights 2025 || Ishq Hai || Unique Click ||',
-        thumbnail: 'assets/portfolio/videos/ishq-hai.jpg',
+        thumbnail: '../assets/portfolio/videos/ishq-hai.jpg',
         youtubeId: '',
         description: '',
         sourceLabel: 'YouTube 4K'
@@ -226,7 +186,7 @@ const PORTFOLIO_ITEMS = [
         location: 'Patna, Bihar',
         couple: 'Jyoti & Satyam',
         title: 'Wedding Highlights || Jyoti & Satyam || a FILM by UNIQUE CLICK || Kiven Mukkhde',
-        thumbnail: 'assets/portfolio/videos/jyoti-satyam.jpg',
+        thumbnail: '../assets/portfolio/videos/jyoti-satyam.jpg',
         youtubeId: '',
         description: '',
         sourceLabel: 'YouTube 4K'
@@ -240,7 +200,7 @@ const PORTFOLIO_ITEMS = [
         location: 'Mandarmani Beach & Dunes',
         couple: 'Atul Singh & Nitu Singh',
         title: 'Pre-Wedding Destination Film || Atul Singh & Nitu Singh || Mandarmani Beach',
-        thumbnail: 'assets/portfolio/videos/atul-nitu.jpg',
+        thumbnail: '../assets/portfolio/videos/atul-nitu.jpg',
         youtubeId: '',
         description: '',
         sourceLabel: 'YouTube 4K'
@@ -255,7 +215,7 @@ const PORTFOLIO_ITEMS = [
         location: 'Patna, Bihar',
         couple: 'Royal Wedding',
         title: 'Sacred Pheras & Royal Bridal Portraits',
-        thumbnail: 'assets/portfolio/photos/photo-01.jpg',
+        thumbnail: '../assets/portfolio/photos/photo-01.jpg',
         sourceLabel: 'Photo Gallery'
     },
     {
@@ -266,7 +226,7 @@ const PORTFOLIO_ITEMS = [
         location: 'Atal Path, Patna',
         couple: 'Couple Editorial',
         title: 'Golden Hour Heritage Pre-Wedding Story',
-        thumbnail: 'assets/portfolio/photos/photo-02.jpg',
+        thumbnail: '../assets/portfolio/photos/photo-02.jpg',
         sourceLabel: 'Photo Gallery'
     },
     {
@@ -277,7 +237,7 @@ const PORTFOLIO_ITEMS = [
         location: 'Patna, Bihar',
         couple: 'Milestone Birthday',
         title: '1st Birthday Cake Smash & Candid Portraits',
-        thumbnail: 'assets/portfolio/photos/photo-03.jpg',
+        thumbnail: '../assets/portfolio/photos/photo-03.jpg',
         sourceLabel: 'Photo Gallery'
     },
     {
@@ -288,7 +248,7 @@ const PORTFOLIO_ITEMS = [
         location: 'Patna, Bihar',
         couple: 'Silver Jubilee',
         title: '25th Anniversary Evening Gala Portraits',
-        thumbnail: 'assets/portfolio/photos/photo-04.jpg',
+        thumbnail: '../assets/portfolio/photos/photo-04.jpg',
         sourceLabel: 'Photo Gallery'
     },
     {
@@ -299,7 +259,7 @@ const PORTFOLIO_ITEMS = [
         location: 'Patna, Bihar',
         couple: 'Ring Ceremony',
         title: 'Ring Exchange & Family Blessings',
-        thumbnail: 'assets/portfolio/photos/photo-05.jpg',
+        thumbnail: '../assets/portfolio/photos/photo-05.jpg',
         sourceLabel: 'Photo Gallery'
     },
 
@@ -312,7 +272,7 @@ const PORTFOLIO_ITEMS = [
         location: '12x36 Horizontal · 50 Sheets',
         couple: 'Wedding Flushmount',
         title: 'Italian Leatherette Royal Wedding Album',
-        thumbnail: 'assets/portfolio/albums/album-01.jpg',
+        thumbnail: '../assets/portfolio/albums/album-01.jpg',
         sourceLabel: 'Album Design'
     },
     {
@@ -323,7 +283,7 @@ const PORTFOLIO_ITEMS = [
         location: '17x24 · 30 Sheets',
         couple: 'Pre-Wedding Book',
         title: 'Minimalist Editorial Pre-Wedding Spread',
-        thumbnail: 'assets/portfolio/albums/album-02.jpg',
+        thumbnail: '../assets/portfolio/albums/album-02.jpg',
         sourceLabel: 'Album Design'
     }
 ];
@@ -495,28 +455,29 @@ function openLightbox(itemId) {
             'Captured in 4K cinema grade by Unique Click By Sonam Singh. Reserve your celebration dates for bespoke coverage.';
     }
 
-    if (item.mediaType === 'videos' && item.youtubeId) {
+    const ytId = (item.youtubeId || '').trim();
+    if (item.mediaType === 'videos' && ytId) {
         lightboxMedia.innerHTML = `<iframe
-    src="https://www.youtube.com/embed/${item.youtubeId.trim()}?autoplay=1&rel=0"
+    src="https://www.youtube.com/embed/${ytId}?autoplay=1&rel=0"
     title="${item.title}"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     referrerpolicy="strict-origin-when-cross-origin"
-    allowfullscreen></iframe>`; 
-    if (lightboxYtLink) {
-      lightboxYtLink.href = `https://www.youtube.com/watch?v=${item.youtubeId}`;
-        lightboxYtLink.style.display = 'inline-flex';
-    }
-} else {
-    lightboxMedia.innerHTML = `<img src="${getItemThumbnail(item)}" alt="${item.title}">`;
-    if (lightboxYtLink) {
-        if (item.youtubeId) {
-            lightboxYtLink.href = `https://www.youtube.com/watch?v=${item.youtubeId}`;
+    allowfullscreen></iframe>`;
+        if (lightboxYtLink) {
+            lightboxYtLink.href = `https://www.youtube.com/watch?v=${ytId}`;
             lightboxYtLink.style.display = 'inline-flex';
-        } else {
-            lightboxYtLink.style.display = 'none';
+        }
+    } else {
+        lightboxMedia.innerHTML = `<img src="${getItemThumbnail(item)}" alt="${item.title}">`;
+        if (lightboxYtLink) {
+            if (ytId) {
+                lightboxYtLink.href = `https://www.youtube.com/watch?v=${ytId}`;
+                lightboxYtLink.style.display = 'inline-flex';
+            } else {
+                lightboxYtLink.style.display = 'none';
+            }
         }
     }
-}
 
 lightboxModal.classList.add('open');
 lightboxModal.setAttribute('aria-hidden', 'false');
@@ -538,38 +499,3 @@ if (lightboxBackdrop) lightboxBackdrop.addEventListener('click', closeLightbox);
 updatePrimaryCounts();
 renderSubFilters();
 renderPortfolioGrid();
-
-// ================= FOOTER GOOGLE REVIEW SLIDER (SMOOTH OPACITY) =================
-const footerReviewItems = document.querySelectorAll('.footer-review-item');
-let currentFooterReview = 1; // matches initial .active review (Apoorva & Prince)
-let footerReviewTimer;
-
-function showFooterReview(index) {
-    footerReviewItems.forEach((item, i) => {
-        item.classList.toggle('active', i === index);
-    });
-    currentFooterReview = index;
-}
-
-function nextFooterReview() {
-    if (!footerReviewItems.length) return;
-    showFooterReview((currentFooterReview + 1) % footerReviewItems.length);
-    resetFooterReviewTimer();
-}
-
-function prevFooterReview() {
-    if (!footerReviewItems.length) return;
-    showFooterReview((currentFooterReview - 1 + footerReviewItems.length) % footerReviewItems.length);
-    resetFooterReviewTimer();
-}
-
-function resetFooterReviewTimer() {
-    clearInterval(footerReviewTimer);
-    footerReviewTimer = setInterval(() => {
-        showFooterReview((currentFooterReview + 1) % footerReviewItems.length);
-    }, 5000);
-}
-
-if (footerReviewItems.length > 0) {
-    resetFooterReviewTimer();
-}

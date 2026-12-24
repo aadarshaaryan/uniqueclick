@@ -1,15 +1,15 @@
 // ================= NAVBAR SCROLL EFFECT =================
 const navbar = document.getElementById('navbar');
 
-window.addEventListener('scroll', () => {
-  if (window.scrollY > 50) {
-    navbar.classList.add('scrolled');
-  } else {
-    navbar.classList.remove('scrolled');
-  }
-});
+if (navbar) {
+  const onScroll = () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 50);
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+}
 
-// ================= MOBILE HAMBURGER MENU =================
+// ================= MOBILE FULL-SCREEN MENU =================
 const mobileMenu = document.getElementById('mobile-menu');
 const btnMenuOpen = document.getElementById('btn-menu-open');
 const btnMenuClose = document.getElementById('btn-menu-close');
@@ -30,27 +30,42 @@ function closeMobileMenu() {
   document.body.classList.remove('menu-open');
 }
 
-if (btnMenuOpen) {
+if (btnMenuOpen && btnMenuClose && mobileMenu) {
   btnMenuOpen.addEventListener('click', openMobileMenu);
-}
-
-if (btnMenuClose) {
   btnMenuClose.addEventListener('click', closeMobileMenu);
+
+  mobileMenu.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', closeMobileMenu);
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && mobileMenu.classList.contains('open')) {
+      closeMobileMenu();
+    }
+  });
 }
 
-document.querySelectorAll('.mobile-nav-links a').forEach((link) => {
-  link.addEventListener('click', closeMobileMenu);
+// ================= FAQ ACCORDION (when present) =================
+const faqItems = document.querySelectorAll('.faq-item');
+
+faqItems.forEach((item) => {
+  const button = item.querySelector('.faq-question');
+  if (!button) return;
+  button.addEventListener('click', () => {
+    const isActive = item.classList.contains('active');
+    faqItems.forEach((other) => other.classList.remove('active'));
+    if (!isActive) {
+      item.classList.add('active');
+    }
+  });
 });
 
-document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape' && mobileMenu?.classList.contains('open')) {
-    closeMobileMenu();
-  }
-});
-
-// ================= FOOTER GOOGLE REVIEW SLIDER (SMOOTH OPACITY) =================
+// ================= FOOTER GOOGLE REVIEW SLIDER =================
 const footerReviewItems = document.querySelectorAll('.footer-review-item');
-let currentFooterReview = 1; // matches initial .active review (Apoorva & Prince)
+const initialActiveReview = Array.from(footerReviewItems).findIndex((item) =>
+  item.classList.contains('active')
+);
+let currentFooterReview = initialActiveReview >= 0 ? initialActiveReview : 0;
 let footerReviewTimer;
 
 function showFooterReview(index) {
@@ -74,6 +89,7 @@ function prevFooterReview() {
 
 function resetFooterReviewTimer() {
   clearInterval(footerReviewTimer);
+  if (!footerReviewItems.length) return;
   footerReviewTimer = setInterval(() => {
     showFooterReview((currentFooterReview + 1) % footerReviewItems.length);
   }, 5000);
@@ -81,4 +97,8 @@ function resetFooterReviewTimer() {
 
 if (footerReviewItems.length > 0) {
   resetFooterReviewTimer();
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) clearInterval(footerReviewTimer);
+    else resetFooterReviewTimer();
+  });
 }
