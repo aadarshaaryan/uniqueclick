@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; Booking Inquiry | Unique Click By Sonam Singh</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="css/contact.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/common.css">
+</head>
+
+<body>
+
+  <!-- ================= NAVBAR (Transparent -> Black on Scroll) ================= -->
+  <header id="navbar">
+    <a href="index.html" class="brand-logo" aria-label="Unique Click Home">
+      <img src="assets/logo.svg" alt="Unique Click Logo" class="header-logo">
+    </a>
+
+    <nav aria-label="Primary Navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="journal.html">Journal</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-right">
+      <div class="social-icons">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        <a href="https://wa.me/918709000182" target="_blank" rel="noopener" aria-label="WhatsApp"><i
+            class="fa-brands fa-whatsapp"></i></a>
+      </div>
+      <a href="#booking-form" class="book-btn">Book Date</a>
+    </div>
+
+    <button class="hamburger-btn" id="btn-menu-open" type="button" aria-label="Open menu" aria-expanded="false"
+      aria-controls="mobile-menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="hero">
+    <img src="assets/contact-hero.jpg" alt="Unique Click Studio" class="hero-img">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="hero-eyebrow">COMMISSION &amp; DATE RESERVATION</span>
+      <h1>Let’s Chronicle Your Love<br>Story</h1>
+      <p>We accept limited royal wedding commissions each season to maintain our uncompromising cinema craftsmanship and
+        personal attention.</p>
+      <div class="hero-breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="crumb-sep">/</span>
+        <span class="crumb-current">Contact &amp; Booking</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MAIN CONTACT & MAP SECTION ================= -->
+  <section class="contact-section section-padding" id="booking-form">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- Left Card: Studio Details -->
+        <div class="contact-card studio-info-card">
+          <span class="card-eyebrow">Flagship Atelier</span>
+          <h2>Unique Click Studio</h2>
+          <p class="card-sub">A sanctuary of visual craftsmanship on Atal Path.</p>
+
+          <ul class="info-list">
+            <li>
+              <span class="info-icon"><i class="fa-solid fa-location-dot"></i></span>
+              <div>
+                <strong>Address:</strong>
+                <p>Flat No. 303, House No. 109, 8B, Atal Path, Indrapuri Road No. 10, Near Canara Bank ATM, Patna, Bihar
+                  – 800024</p>
+              </div>
+            </li>
+            <li>
+              <span class="info-icon"><i class="fa-solid fa-phone"></i></span>
+              <div>
+                <strong>Direct Line:</strong>
+                <p><a href="tel:+918709000182">+91 87090 00182</a></p>
+              </div>
+            </li>
+            <li>
+              <span class="info-icon"><i class="fa-solid fa-envelope"></i></span>
+              <div>
+                <strong>Studio Inquiries:</strong>
+                <p><a href="mailto:uniqueclickpatna@gmail.com">uniqueclickpatna@gmail.com</a></p>
+              </div>
+            </li>
+            <li>
+              <span class="info-icon"><i class="fa-solid fa-clock"></i></span>
+              <div>
+                <strong>Consultation Hours:</strong>
+                <p>Monday – Sunday · 9:00 AM – 8:00 PM (By Appointment)</p>
+              </div>
+            </li>
+          </ul>
+
+          <a href="https://wa.me/918709000182" target="_blank" rel="noopener" class="btn-dark-wa">
+            <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp Directly
+          </a>
+
+          <div class="stats-row">
+            <div class="stat-box">
+              <span class="stat-num">500+</span>
+              <span class="stat-label">Royal Celebrations</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num gold">4.6 <i class="fa-solid fa-star"></i></span>
+              <span class="stat-label">Google Client Rating</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Card: Booking Form + Confirmation State -->
+        <div class="contact-card form-card">
+          <span class="card-eyebrow">Availability Inquiry</span>
+          <h2>Check Availability &amp; Reserve Your Date</h2>
+          <p class="card-sub">Share your celebration dates, venue, and vision with lead cinematographer Sonam Singh.</p>
+
+          <!-- Form -->
+          <form id="contactForm" class="booking-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fullName">Your Full Name *</label>
+                <input type="text" id="fullName" name="fullName" placeholder="e.g. Ananya Sharma" required>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number (WhatsApp) *</label>
+                <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="ananya@example.com">
+              </div>
+              <div class="form-group">
+                <label for="service">Celebration Type *</label>
+                <select id="service" name="service" required>
+                  <option value="" disabled selected>Select Celebration</option>
+                  <option value="Wedding (Photography & Film)">Wedding (Photography &amp; Film)</option>
+                  <option value="Pre-Wedding Shoot">Pre-Wedding Shoot</option>
+                  <option value="Engagement / Ring Ceremony">Engagement / Ring Ceremony</option>
+                  <option value="Maternity & Motherhood">Maternity &amp; Motherhood</option>
+                  <option value="Anniversary Shoot">Anniversary Shoot</option>
+                  <option value="Birthday & Milestone">Birthday &amp; Milestone</option>
+                  <option value="Other Celebration">Other Celebration</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="eventDate">Event Date(s)</label>
+                <div class="date-input-wrap">
+                  <i class="fa-regular fa-calendar date-icon" aria-hidden="true"></i>
+                  <input type="date" id="eventDate" name="eventDate" aria-label="Select Event Date">
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="venue">Venue / City</label>
+                <input type="text" id="venue" name="venue" placeholder="e.g. Hotel Maurya, Patna / Destination">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Vision &amp; Special Requests</label>
+              <textarea id="message" name="message" rows="4"
+                placeholder="Tell us about your love story, functions, or specific moments you want captured..."></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit-gold">✦ CHECK DATE AVAILABILITY &rarr;</button>
+            <p class="form-note" id="formStatus">Direct WhatsApp Notification · You will receive a direct reply within
+              2–4 hours.</p>
+          </form>
+
+          <!-- Confirmation State (shown after submit) -->
+          <div id="formSuccess" class="form-success" hidden>
+            <div class="success-icon-circle" aria-hidden="true">
+              <i class="fa-solid fa-check"></i>
+            </div>
+            <span class="success-eyebrow">Inquiry Received &amp; Dispatched</span>
+            <h3 class="success-title">THANK YOU, <span id="successUserName">GUEST</span>!</h3>
+            <p class="success-desc">
+              Your inquiry has been safely registered in our system. You are now connecting directly with Sonam Singh on
+              WhatsApp.
+            </p>
+            <a id="successWaBtn" href="https://wa.me/918709000182" target="_blank" rel="noopener" class="btn-wa-green">
+              <i class="fa-brands fa-whatsapp"></i> Chat &amp; Send Inquiry on WhatsApp (918709000182) &nearr;
+            </a>
+            <button type="button" id="submitAnotherBtn" class="btn-reset-link">Submit another inquiry</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Full-Width Map Card -->
+      <div class="map-card">
+        <div class="map-card-header">
+          <div>
+            <span class="card-eyebrow">LOCATION &amp; DIRECTIONS</span>
+            <h3>Visit Unique Click Atelier on Atal Path</h3>
+          </div>
+          <a href="https://maps.google.com/?q=Unique+Click+By+Sonam+Singh+Patna" target="_blank" rel="noopener"
+            class="map-ext-link">
+            <i class="fa-solid fa-diamond-turn-right"></i> Open in Google Maps &nearr;
+          </a>
+        </div>
+        <div class="map-embed-wrap">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3428.805419141718!2d85.09918157539573!3d25.623677977438906!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39ed57876aabbde5%3A0x6ab3ea5524170f4d!2sUnique%20Click%20By%20Sonam%20Singh!5e1!3m2!1sen!2sin!4v1798044811097!5m2!1sen!2sin"
+            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= THE UNIQUE CLICK EXPERIENCE (3 STEPS) ================= -->
+  <section class="experience section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="sub-tag">HOW WE CRAFT TOGETHER</span>
+        <h2>The Unique Click Experience</h2>
+        <p class="header-desc">From initial date reservation to the delivery of your royal flushmount album.</p>
+      </div>
+
+      <div class="experience-grid">
+        <div class="exp-card">
+          <span class="exp-num">01.</span>
+          <h3>Consultation &amp; Vision Alignment</h3>
+          <p>We review your dates, ceremony flow, and aesthetic preferences over coffee at our Atal Path atelier or via
+            private video call.</p>
+        </div>
+
+        <div class="exp-card">
+          <span class="exp-num">02.</span>
+          <h3>Crew Allocation &amp; Shoot Day</h3>
+          <p>Sonam Singh and our master cinematographers deploy with Sony FX3 full-frame cinema rigs, G-Master optics,
+            and 4K aerial drones.</p>
+        </div>
+
+        <div class="exp-card">
+          <span class="exp-num">03.</span>
+          <h3>Heirloom Delivery</h3>
+          <p>Receive your color-graded cinematic teaser within 15 days, followed by the complete film series and
+            handcrafted Canvera album.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ SECTION ================= -->
+  <section class="faq-section section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="sub-tag">CURATED INQUIRIES &amp; DETAILS</span>
+        <h2>Everything You Need to Know</h2>
+        <p class="header-desc">Clear answers regarding our travel, cinematography standards, and heirloom deliveries.
+        </p>
+      </div>
+
+      <div class="faq-container">
+        <div class="faq-item active">
+          <button class="faq-question" type="button">
+            <span><span class="faq-num">01.</span> Do you travel for destination weddings outside Patna &amp;
+              Bihar?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Yes, absolutely. We frequently shoot royal destination weddings across India (Varanasi, Kolkata, Delhi
+              NCR, Jaipur, Goa, and Bodh Gaya). Travel, accommodation, and crew logistics are customized transparently
+              in your bespoke proposal.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" type="button">
+            <span><span class="faq-num">02.</span> How far in advance should we reserve our wedding dates?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Because we limit the number of weddings per auspicious date to ensure Sonam Singh’s personal artistic
+              supervision, auspicious dates often book 3 to 6 months in advance. We recommend checking availability as
+              soon as your venue is finalized.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" type="button">
+            <span><span class="faq-num">03.</span> What camera gear and cinema setups are deployed?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Our lead team shoots exclusively on Sony FX3 Cinema Line bodies, Sony A7III, Fujifilm XT4, G-Master f/1.2
+              &amp; f/1.4 prime lenses, DJI Mavic 2 Pro 4K aerial drones, and cinematic continuous lighting rigs to
+              capture every tear, smile, and ritual in cinema-grade 10-bit color.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" type="button">
+            <span><span class="faq-num">04.</span> What is the delivery timeline for films, photos, and albums?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>You receive your social media highlight reel and teaser within 15–20 days. The complete color-graded
+              photographic master collection is delivered within 30 days, followed by custom-designed Canvera or NTR
+              flushmount heirloom albums.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER (Shared with about.html) ================= -->
+  <footer class="site-footer">
+    <!-- Top CTA Banner -->
+    <div class="footer-cta">
+      <div class="container footer-cta-inner">
+        <div class="cta-text">
+          <span class="cta-eyebrow"><i class="fa-solid fa-star"></i> Crafting Timeless Love Stories Since 2016</span>
+          <h2>Let's Begin Your Story</h2>
+          <p>Accepting limited wedding and cinema commissions across Bihar, Jharkhand &amp; destination celebrations
+            nationwide.</p>
+        </div>
+        <div class="cta-actions">
+          <a href="#booking-form" class="btn-gold">Reserve Your Date &rarr;</a>
+          <a href="https://wa.me/918709000182" target="_blank" rel="noopener" class="btn-outline-light">
+            <i class="fa-brands fa-whatsapp"></i> WhatsApp Studio
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Google Rating Strip -->
+    <div class="container">
+      <div class="google-rating-bar">
+        <div class="g-rating-left">
+          <a href="https://maps.google.com/?q=Unique+Click+By+Sonam+Singh+Patna" target="_blank" rel="noopener"
+            class="g-badge" title="View Official Google Business Profile">
+            <svg viewBox="0 0 24 24" width="24" height="24">
+              <path fill="#4285F4"
+                d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z">
+              </path>
+              <path fill="#34A853"
+                d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z">
+              </path>
+              <path fill="#FBBC05"
+                d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z">
+              </path>
+              <path fill="#EA4335"
+                d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z">
+              </path>
+            </svg>
+          </a>
+          <div>
+            <div class="g-score-line">
+              <span class="g-score">4.6</span>
+              <div class="g-stars">★★★★★</div>
+            </div>
+            <a href="https://maps.google.com/?q=Unique+Click+By+Sonam+Singh+Patna" target="_blank" rel="noopener"
+              class="g-count">
+              Google Verified Reviews (500+ Couples) ↗
+            </a>
+          </div>
+        </div>
+
+        <div class="g-review-right">
+          <div id="footerReviewsTrack" class="g-reviews-track">
+            <div class="footer-review-item">
+              <p class="g-review-quote">"Museum-grade flushmount albums with Italian leather. Every guest at our
+                reception was stunned by the photo clarity and candid moments captured by Sonam Singh."</p>
+              <div class="g-review-meta">
+                <span class="g-reviewer">✨ Aditi &amp; Harsh · Destination Wedding</span>
+                <span class="g-verified">Verified Google Review · Patna, Bihar</span>
+              </div>
+            </div>
+            <div class="footer-review-item active">
+              <p class="g-review-quote">"The cinematic wedding film and 3D Canvera album are absolute masterpieces.
+                Sonam Singh captured the tears and joy of our royal ceremony with pure perfection."</p>
+              <div class="g-review-meta">
+                <span class="g-reviewer">✨ Apoorva &amp; Prince · Pre-Wedding &amp; Wedding</span>
+                <span class="g-verified">Verified Google Review · Patna, Bihar</span>
+              </div>
+            </div>
+            <div class="footer-review-item">
+              <p class="g-review-quote">"Felt like watching a grand Bollywood cinema starring us! Sony FX3 cinema
+                quality and drone angles are unmatched in Bihar. Highly recommended!"</p>
+              <div class="g-review-meta">
+                <span class="g-reviewer">✨ Neha &amp; Arvind · Royal Wedding</span>
+                <span class="g-verified">Verified Google Review · Atal Path, Patna</span>
+              </div>
+            </div>
+            <div class="footer-review-item">
+              <p class="g-review-quote">"Extremely professional, punctual, and passionate. Sonam directed us with such
+                ease and delivered our 4K film right on time!"</p>
+              <div class="g-review-meta">
+                <span class="g-reviewer">✨ Randeep &amp; Chandani · Engagement &amp; Cinema</span>
+                <span class="g-verified">Verified Google Review · Patna, Bihar</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="g-nav-btns">
+            <button type="button" onclick="prevFooterReview()" title="Previous Review">‹</button>
+            <button type="button" onclick="nextFooterReview()" title="Next Review">›</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main 4-Column Footer Grid -->
+    <div class="container footer-main">
+      <div class="footer-col footer-brand">
+        <a href="index.html" aria-label="Unique Click Home">
+          <img src="assets/logo.svg" alt="Unique Click Logo" class="footer-logo">
+        </a>
+        <p>Patna's premier luxury wedding cinematography &amp; fine-art photography atelier. Directed by Sonam Singh
+          with full-frame Sony FX3 cinema rigs, 4K aerial drones, and handcrafted Canvera flushmount albums.</p>
+        <div class="footer-location-pills">
+          <span><i class="fa-solid fa-medal"></i> 8+ Yrs Legacy</span>
+          <span><i class="fa-solid fa-video"></i> Sony FX3 Cinema</span>
+        </div>
+        <div class="footer-socials">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://wa.me/918709000182" target="_blank" rel="noopener" aria-label="WhatsApp"><i
+              class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4><i class="fa-solid fa-ring"></i> Services</h4>
+        <ul>
+          <li><a href="services.html"><i class="fa-solid fa-film"></i> Wedding Cinema</a></li>
+          <li><a href="services.html"><i class="fa-solid fa-camera"></i> Pre-Wedding &amp; Drone</a></li>
+          <li><a href="services.html"><i class="fa-solid fa-baby"></i> Maternity Session</a></li>
+          <li><a href="services.html"><i class="fa-regular fa-gem"></i> Engagement Ring</a></li>
+          <li><a href="services.html"><i class="fa-solid fa-champagne-glasses"></i> Anniversary Shoots</a></li>
+          <li><a href="services.html"><i class="fa-solid fa-cake-candles"></i> Birthday &amp; Pre-B'day</a></li>
+          <li><a href="services.html"><i class="fa-solid fa-book-open"></i> Canvera 3D Albums</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4><i class="fa-solid fa-compass"></i> Navigation</h4>
+        <ul>
+          <li><a href="about.html"><i class="fa-solid fa-user"></i> About Sonam Singh</a></li>
+          <li><a href="portfolio.html"><i class="fa-solid fa-images"></i> Curated Portfolio</a></li>
+          <li><a href="services.html"><i class="fa-solid fa-gem"></i> Investment Tiers</a></li>
+          <li><a href="portfolio.html"><i class="fa-solid fa-book"></i> 3D Albums Showcase</a></li>
+          <li><a href="journal.html"><i class="fa-solid fa-feather"></i> Journal &amp; Stories</a></li>
+          <li><a href="contact.html"><i class="fa-solid fa-calendar-check"></i> Check Availability</a></li>
+          <li><a href="#cms" class="cms-link"><i class="fa-solid fa-gear"></i> Studio CMS &nearr;</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col footer-contact">
+        <h4><i class="fa-solid fa-building-columns"></i> Flagship Atelier</h4>
+        <div class="studio-box">
+          <i class="fa-solid fa-location-dot studio-icon"></i>
+          <div>
+            <strong>Patna Main Studio:</strong>
+            <p>Flat No. 303, House No. 109, 8B, Atal Path, Indrapuri Road No. 10, Near Canara Bank ATM, Patna – 800024
+            </p>
+          </div>
+        </div>
+        <div class="studio-box">
+          <i class="fa-solid fa-location-dot studio-icon"></i>
+          <div>
+            <strong>Motihari Branch:</strong>
+            <p>Sri Krishna Nagar, Motihari, Bihar</p>
+          </div>
+        </div>
+        <div class="footer-contact-links">
+          <p><i class="fa-solid fa-phone"></i> <span class="label">Direct Line:</span> <a href="tel:+918709000182">+91
+              87090 00182</a></p>
+          <p><i class="fa-solid fa-clock"></i> <span class="label">Hours:</span> Mon – Sun · 9:00 AM – 8:00 PM</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Legal Bar -->
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 Unique Click By Sonam Singh. | All visual rights reserved.</p>
+        <p class="footer-credit">Website developed and managed by <a href="#">M3 Production</a></p>
+        <div class="footer-bottom-links">
+          <a href="#"><i class="fa-solid fa-file-contract"></i> Terms</a>
+          <a href="#"><i class="fa-solid fa-lock"></i> Privacy</a>
+          <a href="#"><i class="fa-solid fa-shield-halved"></i> Event Policies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full-Screen Mobile Menu Overlay -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu-header">
+      <a href="index.html" class="brand-logo" aria-label="Unique Click Home">
+        <img src="assets/logo.svg" alt="Unique Click Logo" class="header-logo">
+      </a>
+      <button class="menu-close-btn" id="btn-menu-close" type="button" aria-label="Close menu">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <nav class="mobile-menu-nav" aria-label="Mobile Navigation">
+      <ul class="mobile-nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="journal.html">Journal</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="mobile-social-links">
+      <a href="#" aria-label="Instagram">Instagram</a>
+      <a href="#" aria-label="YouTube">YouTube</a>
+      <a href="#" aria-label="Facebook">Facebook</a>
+    </div>
+  </div>
+
+  <!-- External JS -->
+  <script src="js/contact.js"></script>
+</body>
+
+</html>

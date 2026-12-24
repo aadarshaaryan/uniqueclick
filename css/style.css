@@ -1,0 +1,574 @@
+:root {
+    --rose-gold: #e6a8a8;
+    --gold: #d4af37;
+    --text-white: #f8f9fa;
+    --glass-bg: rgba(15, 15, 15, 0.55);
+    --glass-border: rgba(255, 255, 255, 0.18);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body,
+html {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-color: #050505;
+    color: var(--text-white);
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* ================= BACKGROUND VIDEO ================= */
+.video-container {
+    position: fixed;
+    inset: 0;
+    z-index: 1;
+    background: #000;
+}
+
+#bg-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: filter 0.8s ease, transform 0.8s ease, opacity 0.6s ease;
+}
+
+/* Smooth black fade in-out overlay for video transitions */
+.video-fade {
+    position: absolute;
+    inset: 0;
+    background: #000;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.38s ease;
+}
+
+.video-fade.active {
+    opacity: 1;
+}
+
+/* Blurred state when intro overlay is active */
+.intro-active #bg-video {
+    filter: blur(18px) brightness(0.45);
+    transform: scale(1.06);
+}
+
+/* Subtle dark vignette for text readability */
+.video-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 2;
+    background: linear-gradient(to top,
+            rgba(0, 0, 0, 0.72) 0%,
+            rgba(0, 0, 0, 0.1) 40%,
+            rgba(0, 0, 0, 0.55) 100%);
+    pointer-events: none;
+}
+
+/* ================= BRAND LOGO ================= */
+.brand-logo {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+    user-select: none;
+}
+
+.intro-logo {
+    width: clamp(180px, 28vw, 320px);
+    height: auto;
+    display: block;
+    user-select: none;
+}
+
+.header-logo {
+    height: 36px;
+    width: auto;
+    display: block;
+    transition: 0.3s;
+}
+
+.header-logo:hover {
+    transform: scale(1.1);
+}
+
+.brand-logo:hover .header-logo {
+    opacity: 0.85;
+}
+
+/* ================= IMAGE 1: INTRO SPLASH ================= */
+#intro-screen {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    cursor: pointer;
+    padding: 20px;
+    transition: opacity 0.8s ease, visibility 0.8s ease;
+}
+
+#intro-screen.hidden {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.intro-tagline {
+    margin-top: 24px;
+    font-size: 0.72rem;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--rose-gold);
+}
+
+.intro-tagline i {
+    margin-right: 6px;
+    font-size: 0.65rem;
+}
+
+.intro-sub {
+    margin-top: 10px;
+    font-size: 0.95rem;
+    font-weight: 300;
+    color: rgba(255, 255, 255, 0.85);
+    letter-spacing: 0.03em;
+}
+
+.enter-btn {
+    margin-top: 34px;
+    padding: 14px 34px;
+    border-radius: 50px;
+    background: rgba(0, 0, 0, 0.45);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    color: #fff;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    backdrop-filter: blur(8px);
+    transition: all 0.3s ease;
+}
+
+.enter-btn i {
+    color: var(--gold);
+    font-size: 0.7rem;
+}
+
+#intro-screen:hover .enter-btn {
+    border-color: var(--gold);
+    background: rgba(255, 255, 255, 0.08);
+    transform: scale(1.03);
+}
+
+.intro-hint {
+    margin-top: 28px;
+    font-size: 0.65rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.45);
+}
+
+/* ================= IMAGE 2: MAIN UI ================= */
+#main-ui {
+    position: fixed;
+    inset: 0;
+    z-index: 10;
+    opacity: 0;
+    pointer-events: none;
+    touch-action: none;
+    transition: opacity 0.8s ease 0.2s;
+}
+
+#main-ui.visible {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+/* Top Navigation Bar */
+header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 26px 48px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 32px;
+}
+
+nav a {
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    padding-bottom: 6px;
+    position: relative;
+    transition: color 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--gold);
+}
+
+nav a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 1.5px;
+    background: var(--gold);
+    transition: width 0.3s ease;
+}
+
+nav a:hover::after,
+nav a.active::after {
+    width: 100%;
+}
+
+.social-icons {
+    display: flex;
+    gap: 12px;
+}
+
+.social-icons a {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    background: rgba(0, 0, 0, 0.25);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.75rem;
+    text-decoration: none;
+    backdrop-filter: blur(4px);
+    transition: all 0.3s;
+}
+
+.social-icons a:hover {
+    border-color: var(--rose-gold);
+    color: var(--rose-gold);
+    transform: translateY(-2px);
+}
+
+/* Bottom-Left Video Details */
+.video-details {
+    position: absolute;
+    bottom: 48px;
+    left: 48px;
+    max-width: 440px;
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.video-details.fade-out {
+    opacity: 0;
+    transform: translateY(12px);
+}
+
+.detail-category {
+    font-size: 0.68rem;
+    font-weight: 500;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 8px;
+}
+
+.detail-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.4rem, 4vw, 3.3rem);
+    font-weight: 600;
+    line-height: 1.05;
+    color: #fff;
+    margin-bottom: 12px;
+}
+
+.detail-desc {
+    font-size: 0.85rem;
+    font-weight: 300;
+    line-height: 1.55;
+    color: rgba(255, 255, 255, 0.88);
+    margin-bottom: 24px;
+}
+
+.portfolio-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 26px;
+    border-radius: 50px;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    background: rgba(0, 0, 0, 0.3);
+    color: #fff;
+    font-size: 0.68rem;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    text-decoration: none;
+    backdrop-filter: blur(6px);
+    transition: all 0.3s;
+}
+
+.portfolio-btn:hover {
+    background: rgba(255, 255, 255, 0.15);
+    border-color: #fff;
+}
+
+/* Right-Side Floating Control Bar */
+.controls-panel {
+    position: absolute;
+    right: 28px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    padding: 16px 10px;
+    border-radius: 40px;
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    backdrop-filter: blur(12px);
+}
+
+.ctrl-btn {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.06);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.78rem;
+    cursor: pointer;
+    transition: all 0.25s;
+}
+
+.ctrl-btn:hover {
+    background: rgba(255, 255, 255, 0.2);
+    border-color: var(--rose-gold);
+    color: var(--rose-gold);
+}
+
+.ctrl-counter {
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    color: rgba(255, 255, 255, 0.9);
+    margin-top: 2px;
+    user-select: none;
+}
+
+/* ================= MOBILE HAMBURGER & FULL-SCREEN MENU ================= */
+.hamburger-btn {
+    display: none;
+    width: 34px;
+    height: 34px;
+    background: none;
+    border: none;
+    padding: 4px;
+    cursor: pointer;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 5px;
+    z-index: 20;
+}
+
+.hamburger-btn span {
+    display: block;
+    width: 22px;
+    height: 1.5px;
+    background: #fff;
+    border-radius: 1px;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.mobile-menu {
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    background: #000;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 24px 28px 44px;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.35s ease, visibility 0.35s ease;
+}
+
+.mobile-menu.open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+.mobile-menu-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.menu-close-btn {
+    position: relative;
+    width: 34px;
+    height: 34px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.menu-close-btn span {
+    position: absolute;
+    width: 22px;
+    height: 1.5px;
+    background: #fff;
+    border-radius: 1px;
+}
+
+.menu-close-btn span:first-child {
+    transform: rotate(45deg);
+}
+
+.menu-close-btn span:last-child {
+    transform: rotate(-45deg);
+}
+
+.mobile-menu-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+}
+
+.mobile-nav-links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+
+.mobile-nav-links a {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.7rem, 6.2vw, 2.15rem);
+    font-weight: 400;
+    letter-spacing: 0.03em;
+    color: rgba(255, 255, 255, 0.85);
+    text-transform: none;
+    padding-bottom: 0;
+    transition: color 0.3s ease;
+}
+
+.mobile-nav-links a::after {
+    display: none;
+}
+
+.mobile-nav-links a:hover,
+.mobile-nav-links a.active {
+    color: #fff;
+    font-weight: 700;
+}
+
+.mobile-social-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 28px;
+}
+
+.mobile-social-links a {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.78rem;
+    font-weight: 400;
+    letter-spacing: 0.03em;
+    color: rgba(255, 255, 255, 0.65);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.mobile-social-links a:hover {
+    color: var(--rose-gold);
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+    header {
+        padding: 24px 24px;
+    }
+
+    header nav,
+    header .social-icons,
+    .controls-panel {
+        display: none;
+    }
+
+    .hamburger-btn {
+        display: flex;
+    }
+
+    .header-logo {
+        height: 36px;
+    }
+
+    .video-details {
+        left: 24px;
+        right: 24px;
+        bottom: max(56px, env(safe-area-inset-bottom, 56px));
+        max-width: none;
+    }
+
+    .detail-category {
+        font-size: 0.64rem;
+        letter-spacing: 0.2em;
+        margin-bottom: 6px;
+    }
+
+    .detail-title {
+        font-size: clamp(1.9rem, 7.5vw, 2.5rem);
+        margin-bottom: 10px;
+    }
+
+    .detail-desc {
+        font-size: 0.82rem;
+        line-height: 1.5;
+        margin-bottom: 20px;
+        max-width: 360px;
+        text-shadow: 0 1px 8px rgba(0, 0, 0, 0.5);
+    }
+
+    .portfolio-btn {
+        padding: 12px 28px;
+        font-size: 0.68rem;
+    }
+}

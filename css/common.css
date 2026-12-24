@@ -1,0 +1,8 @@
+html{
+    scroll-behavior: smooth;
+}
+
+html::selection{
+    background-color: #d4af37;
+    color: #fff;
+}
