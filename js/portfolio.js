@@ -6,14 +6,33 @@ document.addEventListener('keydown', (e) => {
 });
 
 // ================= PORTFOLIO DATA =================
-const SUB_CATEGORIES = [
-    { key: 'all', label: 'ALL', icon: '✦' },
-    { key: 'pre-wedding', label: 'PRE-WEDDING', icon: '' },
-    { key: 'wedding', label: 'WEDDING', icon: '' },
-    { key: 'birthday', label: 'BIRTHDAY', icon: '' },
-    { key: 'anniversary', label: 'ANNIVERSARY', icon: '' },
-    { key: 'engagement', label: 'ENGAGEMENT', icon: '' }
-];
+const SUB_CATEGORIES_BY_TYPE = {
+    photos: [
+        { key: 'all', label: 'ALL', icon: '✦' },
+        { key: 'pre-wedding', label: 'PRE-WEDDING', icon: '' },
+        { key: 'wedding', label: 'WEDDING', icon: '' },
+        { key: 'maternity', label: 'MATERNITY', icon: '' },
+        { key: 'birthday', label: 'BIRTHDAY', icon: '' },
+        { key: 'anniversary', label: 'ANNIVERSARY', icon: '' },
+        { key: 'engagement', label: 'ENGAGEMENT', icon: '' },
+        { key: 'couples', label: 'COUPLES', icon: '' }
+    ],
+    videos: [
+        { key: 'all', label: 'ALL', icon: '✦' },
+        { key: 'pre-wedding', label: 'PRE-WEDDING', icon: '' },
+        { key: 'wedding', label: 'WEDDING', icon: '' },
+        { key: 'birthday', label: 'BIRTHDAY', icon: '' },
+        { key: 'anniversary', label: 'ANNIVERSARY', icon: '' },
+        { key: 'engagement', label: 'ENGAGEMENT', icon: '' }
+    ],
+    albums: [
+        { key: 'all', label: 'ALL', icon: '✦' },
+        { key: 'pre-wedding', label: 'PRE-WEDDING', icon: '' },
+        { key: 'wedding', label: 'WEDDING', icon: '' },
+        { key: 'anniversary', label: 'ANNIVERSARY', icon: '' },
+        { key: 'engagement', label: 'ENGAGEMENT', icon: '' }
+    ]
+};
 
 const MEDIA_LABELS = {
     photos: 'Photos Stories',
@@ -47,7 +66,7 @@ const PORTFOLIO_ITEMS = [
         couple: 'Namita & Ravi',
         title: 'Namita & Ravi Prakash || Wedding Highlights 2026 || Unique Click',
         thumbnail: '../assets/portfolio/videos/namita-ravi.jpg',
-        youtubeId: '',
+        youtubeId: 'PuYy-Z5ZJ0g',
         description: '',
         sourceLabel: 'YouTube 4K'
     },
@@ -206,28 +225,30 @@ const PORTFOLIO_ITEMS = [
         sourceLabel: 'YouTube 4K'
     },
 
-    // -------- SAMPLE PHOTOS STORIES (Expand up to 21 items) --------
+    // -------- SAMPLE PHOTOS STORIES (Add more paths to `images` for real counts) --------
     {
         id: 'pho-01',
         mediaType: 'photos',
         category: 'wedding',
-        badgeLabel: 'Wedding Story',
+        badgeLabel: 'Wedding',
         location: 'Patna, Bihar',
         couple: 'Royal Wedding',
         title: 'Sacred Pheras & Royal Bridal Portraits',
         thumbnail: '../assets/portfolio/photos/photo-01.jpg',
-        sourceLabel: 'Photo Gallery'
+        images: ['../assets/portfolio/photos/photo-01.jpg'],
+        sourceLabel: 'Curated Album'
     },
     {
         id: 'pho-02',
         mediaType: 'photos',
         category: 'pre-wedding',
-        badgeLabel: 'Pre-Wedding',
-        location: 'Atal Path, Patna',
-        couple: 'Couple Editorial',
+        badgeLabel: 'Pre Wedding',
+        location: 'Patna, Bihar',
+        couple: 'Pre-Wedding Collection',
         title: 'Golden Hour Heritage Pre-Wedding Story',
         thumbnail: '../assets/portfolio/photos/photo-02.jpg',
-        sourceLabel: 'Photo Gallery'
+        images: ['../assets/portfolio/photos/photo-02.jpg'],
+        sourceLabel: 'Curated Album'
     },
     {
         id: 'pho-03',
@@ -238,7 +259,8 @@ const PORTFOLIO_ITEMS = [
         couple: 'Milestone Birthday',
         title: '1st Birthday Cake Smash & Candid Portraits',
         thumbnail: '../assets/portfolio/photos/photo-03.jpg',
-        sourceLabel: 'Photo Gallery'
+        images: ['../assets/portfolio/photos/photo-03.jpg'],
+        sourceLabel: 'Curated Album'
     },
     {
         id: 'pho-04',
@@ -249,7 +271,8 @@ const PORTFOLIO_ITEMS = [
         couple: 'Silver Jubilee',
         title: '25th Anniversary Evening Gala Portraits',
         thumbnail: '../assets/portfolio/photos/photo-04.jpg',
-        sourceLabel: 'Photo Gallery'
+        images: ['../assets/portfolio/photos/photo-04.jpg'],
+        sourceLabel: 'Curated Album'
     },
     {
         id: 'pho-05',
@@ -260,7 +283,8 @@ const PORTFOLIO_ITEMS = [
         couple: 'Ring Ceremony',
         title: 'Ring Exchange & Family Blessings',
         thumbnail: '../assets/portfolio/photos/photo-05.jpg',
-        sourceLabel: 'Photo Gallery'
+        images: ['../assets/portfolio/photos/photo-05.jpg'],
+        sourceLabel: 'Curated Album'
     },
 
     // -------- SAMPLE ALBUMS DESIGNS (Expand up to 11 items) --------
@@ -269,9 +293,10 @@ const PORTFOLIO_ITEMS = [
         mediaType: 'albums',
         category: 'wedding',
         badgeLabel: 'Canvera 3D Album',
-        location: '12x36 Horizontal · 50 Sheets',
-        couple: 'Wedding Flushmount',
-        title: 'Italian Leatherette Royal Wedding Album',
+        spreadLabel: '18x24 Portrait Spread',
+        location: 'Arrah, Patna, Bihar',
+        couple: 'Chhavi & Rakesh',
+        title: 'Chhavi & Rakesh',
         thumbnail: '../assets/portfolio/albums/album-01.jpg',
         sourceLabel: 'Album Design'
     },
@@ -280,7 +305,8 @@ const PORTFOLIO_ITEMS = [
         mediaType: 'albums',
         category: 'pre-wedding',
         badgeLabel: 'Photobook',
-        location: '17x24 · 30 Sheets',
+        spreadLabel: '18x24 Portrait Spread',
+        location: 'Patna, Bihar',
         couple: 'Pre-Wedding Book',
         title: 'Minimalist Editorial Pre-Wedding Spread',
         thumbnail: '../assets/portfolio/albums/album-02.jpg',
@@ -316,8 +342,13 @@ function updatePrimaryCounts() {
 function renderSubFilters() {
     if (!subFiltersContainer) return;
     const itemsInTab = PORTFOLIO_ITEMS.filter((item) => item.mediaType === activeMediaType);
+    const categories = SUB_CATEGORIES_BY_TYPE[activeMediaType] || SUB_CATEGORIES_BY_TYPE.videos;
 
-    subFiltersContainer.innerHTML = SUB_CATEGORIES.map((cat) => {
+    if (!categories.some((cat) => cat.key === activeSubCategory)) {
+        activeSubCategory = 'all';
+    }
+
+    subFiltersContainer.innerHTML = categories.map((cat) => {
         const count = cat.key === 'all'
             ? itemsInTab.length
             : itemsInTab.filter((item) => item.category === cat.key).length;
@@ -340,6 +371,88 @@ function renderSubFilters() {
     });
 }
 
+function renderCardMarkup(item) {
+    const thumbSrc = getItemThumbnail(item);
+
+    if (item.mediaType === 'photos') {
+        const realCount = Array.isArray(item.images)
+            ? item.images.length
+            : (item.thumbnail ? 1 : 0);
+        const countBadge = realCount > 0
+            ? `<span class="card-count-badge"><i class="fa-regular fa-image"></i> ${realCount} ${realCount === 1 ? 'Photo' : 'Photos'}</span>`
+            : '';
+
+        return `
+      <article class="portfolio-card portfolio-card--photo" data-id="${item.id}" tabindex="0" role="button" aria-label="${item.title}">
+        <img src="${thumbSrc}" alt="${item.title}" loading="lazy" decoding="async">
+        <div class="card-overlay">
+          <div class="card-top">
+            <span class="card-cat-badge">${item.badgeLabel}</span>
+            ${countBadge}
+          </div>
+          <div class="card-bottom">
+            <p class="card-sub-meta">${item.location} · ${item.couple}</p>
+            <h3 class="card-title">${item.title}</h3>
+            <div class="card-action-row">
+              <span>View Photo Story &rarr;</span>
+              <span class="card-source-tag">${item.sourceLabel || 'Curated Album'}</span>
+            </div>
+          </div>
+        </div>
+      </article>
+    `;
+    }
+
+    if (item.mediaType === 'albums') {
+        const spreadText = item.spreadLabel || '18x24 Portrait Spread';
+
+        return `
+      <article class="portfolio-card portfolio-card--album" data-id="${item.id}" tabindex="0" role="button" aria-label="${item.title}">
+        <div class="album-stage">
+          <div class="album-book">
+            <img src="${thumbSrc}" alt="${item.title}" loading="lazy" decoding="async">
+          </div>
+        </div>
+        <div class="album-info">
+          <div class="album-meta-row">
+            <span class="album-location"><i class="fa-solid fa-location-dot"></i> ${item.location}</span>
+            <span class="album-couple">${item.couple}</span>
+          </div>
+          <h3 class="album-title">${item.title}</h3>
+          <span class="album-spec-pill"><i class="fa-solid fa-ruler-combined"></i> ${spreadText}</span>
+          <button type="button" class="album-preview-btn">Preview Album &rarr;</button>
+        </div>
+      </article>
+    `;
+    }
+
+    // Default: Cinema Films (videos)
+    const durationHtml = item.duration
+        ? `<span class="card-duration-badge"><i class="fa-regular fa-clock"></i> ${item.duration}</span>`
+        : '';
+
+    return `
+      <article class="portfolio-card portfolio-card--video" data-id="${item.id}" tabindex="0" role="button" aria-label="${item.title}">
+        <img src="${thumbSrc}" alt="${item.title}" loading="lazy" decoding="async">
+        <div class="card-overlay">
+          <div class="card-top">
+            <span class="card-cat-badge"><i class="fa-solid fa-film"></i> ${item.badgeLabel}</span>
+            ${durationHtml}
+          </div>
+          <div class="card-play-btn" aria-hidden="true"><i class="fa-solid fa-play"></i></div>
+          <div class="card-bottom">
+            <p class="card-sub-meta">${item.location} · ${item.couple}</p>
+            <h3 class="card-title">${item.title}</h3>
+            <div class="card-action-row">
+              <span>&#9654; Watch 4K Cinema</span>
+              <span class="card-source-tag">${item.sourceLabel || 'YouTube 4K'}</span>
+            </div>
+          </div>
+        </div>
+      </article>
+    `;
+}
+
 function renderPortfolioGrid() {
     if (!portfolioGrid || !emptyState) return;
 
@@ -348,6 +461,8 @@ function renderPortfolioGrid() {
         const matchesCat = activeSubCategory === 'all' || item.category === activeSubCategory;
         return matchesMedia && matchesCat;
     });
+
+    portfolioGrid.dataset.mediaType = activeMediaType;
 
     if (breadcrumbCurrent) {
         breadcrumbCurrent.textContent = MEDIA_LABELS[activeMediaType] || 'Portfolio';
@@ -360,39 +475,7 @@ function renderPortfolioGrid() {
     }
 
     emptyState.hidden = true;
-    portfolioGrid.innerHTML = filtered.map((item) => {
-        const isVideo = item.mediaType === 'videos';
-        const icon = isVideo ? '🎬' : item.mediaType === 'albums' ? '📖' : '📸';
-        const durationHtml = item.duration
-            ? `<span class="card-duration-badge">⏱ ${item.duration}</span>`
-            : '';
-        const playBtnHtml = isVideo
-            ? `<div class="card-play-btn" aria-hidden="true"><i class="fa-solid fa-play"></i></div>`
-            : '';
-        const actionText = isVideo ? '▶ Watch 4K Cinema' : 'View Story →';
-        const thumbSrc = getItemThumbnail(item);
-
-        return `
-      <article class="portfolio-card" data-id="${item.id}" tabindex="0" role="button" aria-label="${item.title}">
-        <img src="${thumbSrc}" alt="${item.title}" loading="lazy">
-        <div class="card-overlay">
-          <div class="card-top">
-            <span class="card-cat-badge">${icon} ${item.badgeLabel}</span>
-            ${durationHtml}
-          </div>
-          ${playBtnHtml}
-          <div class="card-bottom">
-            <p class="card-sub-meta">${item.location} · ${item.couple}</p>
-            <h3 class="card-title">${item.title}</h3>
-            <div class="card-action-row">
-              <span>${actionText}</span>
-              <span class="card-source-tag">${item.sourceLabel}</span>
-            </div>
-          </div>
-        </div>
-      </article>
-    `;
-    }).join('');
+    portfolioGrid.innerHTML = filtered.map(renderCardMarkup).join('');
 
     portfolioGrid.querySelectorAll('.portfolio-card').forEach((card) => {
         card.addEventListener('click', () => openLightbox(card.dataset.id));
@@ -494,6 +577,23 @@ function closeLightbox() {
 
 if (lightboxClose) lightboxClose.addEventListener('click', closeLightbox);
 if (lightboxBackdrop) lightboxBackdrop.addEventListener('click', closeLightbox);
+
+// Apply URL query filters if provided (e.g. ?type=photos&category=engagement)
+const urlParams = new URLSearchParams(window.location.search);
+const paramType = urlParams.get('type');
+const paramCategory = urlParams.get('category');
+
+if (paramType && SUB_CATEGORIES_BY_TYPE[paramType]) {
+    activeMediaType = paramType;
+    primaryButtons.forEach((b) => {
+        const active = b.dataset.type === activeMediaType;
+        b.classList.toggle('active', active);
+        b.setAttribute('aria-selected', active);
+    });
+}
+if (paramCategory) {
+    activeSubCategory = paramCategory;
+}
 
 // Initial render
 updatePrimaryCounts();
