@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Album Viewer | Soulmate Cinematics By Sonam Singh</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="../css/album-viewer.css">
+</head>
+
+<body>
+  <div class="av-app">
+    <!-- Top Bar -->
+    <header class="av-topbar">
+      <div class="av-title-group">
+        <div class="av-icon-badge" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+        </div>
+        <div>
+          <span class="av-eyebrow" id="av-eyebrow">ALBUM</span>
+          <h1 class="av-title" id="av-title">Loading Album...</h1>
+        </div>
+      </div>
+
+      <div class="av-top-controls">
+        <span class="av-pill av-spec-pill" id="av-spec">18x24 Portrait Spread</span>
+
+        <div class="av-zoom-group" aria-label="Zoom Controls">
+          <button type="button" class="av-zoom-btn" id="av-zoom-out" title="Zoom out" aria-label="Zoom out">&minus;</button>
+          <span class="av-zoom-label" id="av-zoom-label">100%</span>
+          <button type="button" class="av-zoom-btn" id="av-zoom-in" title="Zoom in" aria-label="Zoom in">+</button>
+          <button type="button" class="av-zoom-btn" id="av-zoom-reset" title="Reset zoom">1:1</button>
+        </div>
+
+        <button type="button" class="av-pill av-fullscreen-btn" id="av-fullscreen" aria-label="Toggle fullscreen">
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          <span class="av-btn-text">Fullscreen</span>
+        </button>
+
+        <a href="../portfolio/?type=albums" class="av-close-btn" aria-label="Close album viewer" title="Back to Albums">&times;</a>
+      </div>
+    </header>
+
+    <!-- Main Stage -->
+    <main class="av-stage" id="av-stage">
+      <button type="button" class="av-arrow av-arrow--prev" id="av-prev" aria-label="Previous spread">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+
+      <div class="av-spread-wrap" id="av-spread-wrap"></div>
+
+      <button type="button" class="av-arrow av-arrow--next" id="av-next" aria-label="Next spread">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+    </main>
+
+    <!-- Collapsible Thumbnail Strip (closed initially) -->
+    <section class="av-thumbs-panel" id="av-thumbs-panel" aria-label="Spread overview" hidden>
+      <div class="av-thumbs-head">
+        <span>Spread Overview &amp; Quick Jump</span>
+        <button type="button" class="av-thumbs-close" id="av-thumbs-close">&times; Close</button>
+      </div>
+      <div class="av-thumbs-track" id="av-thumbs-track"></div>
+    </section>
+
+    <!-- Bottom Controls -->
+    <footer class="av-bottombar">
+      <div class="av-bottom-left">
+        <button type="button" class="av-pill av-thumbs-btn" id="av-thumbs-toggle" aria-label="Toggle thumbnails">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+          <span class="av-btn-text">Thumbnails</span>
+        </button>
+        <span class="av-status-pill" id="av-status">Cover</span>
+      </div>
+
+      <div class="av-scrubber">
+        <span>Cover</span>
+        <input type="range" id="av-scrubber" min="0" max="0" value="0" aria-label="Jump to spread">
+        <span>Back</span>
+      </div>
+
+      <div class="av-bottom-right">
+        <button type="button" class="av-nav-btn" id="av-auto">&#9654; Auto</button>
+        <button type="button" class="av-nav-btn" id="av-btn-prev">&#9664; Prev</button>
+        <button type="button" class="av-nav-btn av-nav-btn--primary" id="av-btn-next">Next &#9654;</button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- External JS -->
+  <script src="../js/portfolio.js" defer></script>
+  <script src="../js/album-viewer.js" defer></script>
+</body>
+
+</html>

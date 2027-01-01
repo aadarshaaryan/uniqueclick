@@ -1,0 +1,115 @@
+/* ================= STUDIO POLICIES PAGE ================= */
+body {
+  background-color: #faf8f5;
+}
+
+.policies-section {
+  padding: 58px 0 88px;
+}
+
+.policy-nav-pills {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 36px;
+}
+
+.policy-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  background: #ffffff;
+  border: 1px solid #e4dfd4;
+  color: var(--text-dark);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: border-color 0.22s ease, color 0.22s ease, transform 0.22s ease;
+}
+
+.policy-pill:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+  transform: translateY(-1px);
+}
+
+.policies-stack {
+  max-width: 920px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.policy-card {
+  background: #ffffff;
+  border: 1px solid #e7e2d9;
+  border-radius: 22px;
+  padding: 34px 36px;
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.03);
+  scroll-margin-top: 104px;
+}
+
+.policy-eyebrow {
+  display: block;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 6px;
+}
+
+.policy-card h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(1.65rem, 3vw, 2.1rem);
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-bottom: 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #f0ece4;
+}
+
+.policy-card p {
+  font-size: 0.86rem;
+  line-height: 1.75;
+  color: #46424a;
+  margin-bottom: 14px;
+}
+
+.policy-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.policy-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.83rem;
+  line-height: 1.65;
+  color: #36323a;
+}
+
+.policy-list li i {
+  color: var(--gold);
+  margin-top: 4px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 640px) {
+  .policy-card {
+    padding: 24px 20px;
+    border-radius: 18px;
+  }
+}

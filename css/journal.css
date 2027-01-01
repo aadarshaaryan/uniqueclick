@@ -3,6 +3,11 @@
 }
 
 /* ================= JOURNAL GRID & CLICKABLE CARDS ================= */
+
+.hero-img {
+  object-position:center 85%;
+}
+
 .journal-section {
   background-color: var(--cream-bg);
 }

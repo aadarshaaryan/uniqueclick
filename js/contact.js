@@ -18,7 +18,7 @@ if (contactForm) {
     const message = document.getElementById('message').value.trim() || 'No additional notes';
 
     const whatsappText =
-      `Hello Unique Click Studio! I'd like to check availability:\n\n` +
+      `Hello Soulmate Cinematics Studio! I'd like to check availability:\n\n` +
       `*Name:* ${name}\n` +
       `*Phone:* ${phone}\n` +
       `*Email:* ${email}\n` +
@@ -27,7 +27,7 @@ if (contactForm) {
       `*Event Date:* ${date}\n` +
       `*Details:* ${message}`;
 
-    const waUrl = `https://wa.me/918709000182?text=${encodeURIComponent(whatsappText)}`;
+    const waUrl = `https://wa.me/918409457513?text=${encodeURIComponent(whatsappText)}`;
 
     if (successUserName) {
       successUserName.textContent = (name || 'GUEST').toUpperCase();

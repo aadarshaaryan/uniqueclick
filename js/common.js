@@ -102,3 +102,21 @@ if (footerReviewItems.length > 0) {
     else resetFooterReviewTimer();
   });
 }
+
+// ================= SHARED SUBPAGE UTILITIES =================
+function resolveSubpageAsset(src) {
+  if (!src) return '';
+  if (/^(https?:|\/|\.\.\/\.\.\/)/i.test(src)) return src;
+  if (src.startsWith('../assets/')) return '../' + src;
+  if (src.startsWith('assets/')) return '../../' + src;
+  return src;
+}
+
+function escapeHtml(value) {
+  return String(value || '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}

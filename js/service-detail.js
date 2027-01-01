@@ -5,7 +5,7 @@ const SERVICE_DETAILS = {
     shortLabel: 'Pre-Wedding',
     eyebrow: '✦ Pre-Wedding Collection',
     subtitle: 'Destination Shoots & 4K Drone Aerials',
-    heroImage: '../../assets/service-prewedding.jpg',
+    heroImage: '../../assets/service-prewedding.webp',
     portfolioCategory: 'pre-wedding',
     visionP1: 'Cinematic story-driven pre-wedding shoots designed around your chemistry, wardrobe, and the golden light of iconic locations across Patna, Bihar, and India.',
     visionP2: 'Every frame is directed with a fine-art editorial eye — blending sweeping 4K drone aerials, unscripted romance, and cinema-grade color grading.',
@@ -69,7 +69,7 @@ const SERVICE_DETAILS = {
     shortLabel: 'Wedding',
     eyebrow: '✦ Royal Indian Weddings',
     subtitle: '2 Days Full Royal Ceremony Coverage',
-    heroImage: '../../assets/service-wedding.jpg',
+    heroImage: '../../assets/service-wedding.webp',
     portfolioCategory: 'wedding',
     visionP1: 'Comprehensive multi-day wedding coverage capturing sacred rituals, unguarded tears, joyful laughter, and the grandeur of every celebration.',
     visionP2: 'Directed by Sonam Singh with dual-body Sony FX3 cinema rigs, G-Master prime optics, 4K drones, and museum-grade Canvera flushmount albums.',
@@ -132,7 +132,7 @@ const SERVICE_DETAILS = {
     shortLabel: 'Maternity',
     eyebrow: '✦ Grace & Motherhood',
     subtitle: 'Studio Lighting & Scenic Landscapes',
-    heroImage: '../../assets/service-maternity.jpg',
+    heroImage: '../../assets/service-maternity.webp',
     portfolioCategory: 'maternity',
     visionP1: 'Celebrating the quiet strength and radiance of motherhood with calm direction, soft natural light, and timeless editorial styling.',
     visionP2: 'Whether in our studio with flowing designer gowns or outdoors at golden hour, every portrait is crafted as a warm family heirloom.',
@@ -192,7 +192,7 @@ const SERVICE_DETAILS = {
     shortLabel: 'Birthday',
     eyebrow: '✦ Childhood Wonder',
     subtitle: 'Themed Cake Smash & Evening Galas',
-    heroImage: '../../assets/service-birthday.jpg',
+    heroImage: '../../assets/service-birthday.webp',
     portfolioCategory: 'birthday',
     visionP1: 'Vibrant milestone birthday stories and whimsical pre-birthday concepts capturing genuine giggles, cake smashes, and pure family joy.',
     visionP2: 'From bespoke studio themes to lively evening birthday galas, we preserve every fleeting chapter of childhood in crisp cinema quality.',
@@ -252,7 +252,7 @@ const SERVICE_DETAILS = {
     shortLabel: 'Anniversary',
     eyebrow: '✦ Milestones of Love',
     subtitle: 'Timeless Romance & Legacy Stories',
-    heroImage: '../../assets/service-anniversary.jpg',
+    heroImage: '../../assets/service-anniversary.webp',
     portfolioCategory: 'anniversary',
     visionP1: 'Honoring decades of companionship, silver and golden jubilees, and intimate vow renewals with warmth, grace, and editorial artistry.',
     visionP2: 'Every family toast, nostalgic glance, and sunset portrait is framed thoughtfully so generations can revisit the story together.',
@@ -312,7 +312,7 @@ const SERVICE_DETAILS = {
     shortLabel: 'Engagement',
     eyebrow: '✦ Engagement Collection',
     subtitle: 'Stage Elegance & Ritual Cinema',
-    heroImage: '../../assets/service-engagement.jpg',
+    heroImage: '../../assets/service-engagement.webp',
     portfolioCategory: 'engagement',
     visionP1: 'Ring ceremonies mark the official start of wedding celebrations. We capture candid exchanges, emotional blessings, and family celebrations with crisp perfection.',
     visionP2: 'Every frame is directed with a fine-art aesthetic — blending natural golden light, unscripted emotional candid moments, and Hollywood-grade 4K color grading tailored to the sacred rituals and cultural elegance of Indian celebrations.',
@@ -372,7 +372,7 @@ const SERVICE_DETAILS = {
     shortLabel: 'Couple Sessions',
     eyebrow: '✦ Couple Sessions Collection',
     subtitle: 'Casual Chic & Editorial Stories',
-    heroImage: '../../assets/service-couple.jpg',
+    heroImage: '../../assets/service-couple.webp',
     portfolioCategory: 'couples',
     visionP1: 'Whether it is a casual weekend date shoot, post-wedding session, or holiday portraiture, our couple sessions deliver warm, Pinterest-worthy aesthetics.',
     visionP2: 'Every frame is directed with a fine-art aesthetic — blending natural golden light, unscripted emotional candid moments, and Hollywood-grade 4K color grading tailored to your authentic bond.',
@@ -428,14 +428,6 @@ const SERVICE_DETAILS = {
   }
 };
 
-function resolveSubpageAsset(src) {
-  if (!src) return '';
-  if (/^(https?:|\/|\.\.\/\.\.\/)/i.test(src)) return src;
-  if (src.startsWith('../assets/')) return '../' + src;
-  if (src.startsWith('assets/')) return '../../' + src;
-  return src;
-}
-
 function renderServiceDetail() {
   const slug = document.body.dataset.service;
   const root = document.getElementById('service-detail-root');
@@ -444,7 +436,7 @@ function renderServiceDetail() {
 
   const portfolioUrl = `../../portfolio/?type=photos&category=${data.portfolioCategory}`;
   const bookingUrl = '../../contact/#booking-form';
-  const waUrl = 'https://wa.me/918709000182';
+  const waUrl = 'https://wa.me/918409457513';
 
   // Pull real matching photo stories from PORTFOLIO_ITEMS (loaded from portfolio.js)
   const allItems = typeof PORTFOLIO_ITEMS !== 'undefined' && Array.isArray(PORTFOLIO_ITEMS)
@@ -493,7 +485,10 @@ function renderServiceDetail() {
     matchingStories.length > 0
       ? matchingStories
           .map((story) => {
-            const thumb = resolveSubpageAsset(story.thumbnail || '');
+            const rawThumb = typeof getItemThumbnail === 'function'
+              ? getItemThumbnail(story)
+              : (story.images?.[0] || story.thumbnail || '');
+            const thumb = resolveSubpageAsset(rawThumb);
             return `
             <a href="${portfolioUrl}" class="sd-story-card">
               <img src="${thumb}" alt="${story.title}" loading="lazy" decoding="async">
@@ -600,7 +595,7 @@ function renderServiceDetail() {
         </div>
         <div class="sd-cta-meta">
           <span>✦ Flagship Studio: Atal Path, Indrapuri Rd. No. 10, Patna</span>
-          <span>✦ Direct Line: +91 87090 00182</span>
+          <span>✦ Direct Line: +91 8409457513</span>
           <span>✦ Pan-India Destination Travel</span>
         </div>
       </div>
