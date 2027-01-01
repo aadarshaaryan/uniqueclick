@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 
 <head>
@@ -7,27 +7,26 @@
     <title>Our Curated Portfolio | Soulmate Cinematics By Sonam Singh</title>
 
     <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
         href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap"
-        rel="stylesheet">
+        rel="stylesheet" />
 
     <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
 
     <!-- External CSS -->
-    <link rel="stylesheet" href="../css/common.css">
-    <link rel="stylesheet" href="../css/portfolio.css">
-    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/common.css" />
+    <link rel="stylesheet" href="../css/portfolio.css" />
+    <link rel="stylesheet" href="../css/footer.css" />
 </head>
 
 <body>
-
     <!-- ================= NAVBAR (Transparent -> Black on Scroll) ================= -->
     <header id="navbar">
         <a href="../" class="brand-logo" aria-label="Soulmate Cinematics Home">
-            <img src="../assets/logo.svg" alt="Soulmate Cinematics Logo" class="header-logo">
+            <img src="../assets/logo.svg" alt="Soulmate Cinematics Logo" class="header-logo" />
         </a>
 
         <nav aria-label="Primary Navigation">
@@ -43,9 +42,12 @@
 
         <div class="nav-right">
             <div class="social-icons">
-                <a href="https://www.facebook.com/uniqueclick.co/" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-                <a href="https://www.instagram.com/uniqueclick.co" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                <a href="https://www.youtube.com/@uniqueclick87" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                <a href="https://www.facebook.com/uniqueclick.co/" aria-label="Facebook"><i
+                        class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/uniqueclick.co" aria-label="Instagram"><i
+                        class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.youtube.com/@uniqueclick87" aria-label="YouTube"><i
+                        class="fa-brands fa-youtube"></i></a>
                 <a href="https://wa.me/918409457513" target="_blank" rel="noopener" aria-label="WhatsApp"><i
                         class="fa-brands fa-whatsapp"></i></a>
             </div>
@@ -62,13 +64,15 @@
 
     <!-- ================= HERO SECTION ================= -->
     <section class="hero">
-        <img src="../assets/portfolio-hero.webp" alt="Our Curated Portfolio" class="hero-img">
+        <img src="../assets/portfolio-hero.webp" alt="Our Curated Portfolio" class="hero-img" />
         <div class="hero-overlay"></div>
         <div class="hero-content">
             <span class="hero-eyebrow">SELECTED WORK · CINEMATIC FILMS · ALBUM DESIGNS</span>
             <h1>Our Curated Portfolio</h1>
-            <p>A visual chronicle of royal celebrations, 4K cinematic wedding films, and handcrafted flushmount albums
-                captured across India.</p>
+            <p>
+                A visual chronicle of royal celebrations, 4K cinematic wedding films,
+                and handcrafted flushmount albums captured across India.
+            </p>
             <div class="hero-breadcrumb">
                 <a href="../">Home</a>
                 <span class="crumb-sep">/</span>
@@ -82,7 +86,6 @@
     <!-- ================= PORTFOLIO FILTERS & GRID ================= -->
     <section class="portfolio-section section-padding">
         <div class="container">
-
             <!-- Level 1: Primary Media Filter Bar -->
             <div class="filter-bar-wrap">
                 <div class="primary-filter-bar" id="primary-filters" role="tablist" aria-label="Portfolio Media Types">
@@ -92,12 +95,12 @@
                     </button>
                     <button type="button" class="primary-pill active" data-type="videos" role="tab"
                         aria-selected="true">
-                        <span class="pill-emoji">🎬</span> Cinema Films <span class="pill-badge"
-                            data-count-type="videos">13</span>
+                        <span class="pill-emoji">🎬</span> Cinema Films
+                        <span class="pill-badge" data-count-type="videos">13</span>
                     </button>
                     <button type="button" class="primary-pill" data-type="albums" role="tab" aria-selected="false">
-                        <span class="pill-emoji">📖</span> Albums Designs <span class="pill-badge"
-                            data-count-type="albums">2</span>
+                        <span class="pill-emoji">📖</span> Albums Designs
+                        <span class="pill-badge" data-count-type="albums">2</span>
                     </button>
                 </div>
             </div>
@@ -116,9 +119,11 @@
 
             <!-- Empty State (if a category has 0 items in selected tab) -->
             <div class="empty-state" id="empty-state" hidden>
-                <p>No items in this category yet. Select <strong>ALL</strong> to explore more work.</p>
+                <p>
+                    No items in this category yet. Select <strong>ALL</strong> to
+                    explore more work.
+                </p>
             </div>
-
         </div>
     </section>
 
@@ -126,7 +131,6 @@
     <div class="lightbox-modal" id="lightbox-modal" aria-hidden="true">
         <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
         <div class="lightbox-dialog" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
-
             <!-- Top Header Bar -->
             <div class="lightbox-header">
                 <div class="lightbox-header-left">
@@ -143,8 +147,9 @@
                     <a id="lightbox-yt-link" href="#" target="_blank" rel="noopener" class="btn-watch-yt">
                         Watch on YouTube &nearr;
                     </a>
-                    <button type="button" class="lightbox-close" id="lightbox-close"
-                        aria-label="Close preview">&times;</button>
+                    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close preview">
+                        &times;
+                    </button>
                 </div>
             </div>
 
@@ -158,21 +163,24 @@
                         <span id="lightbox-location"><i class="fa-solid fa-location-dot"></i> Patna, Bihar</span>
                         <span id="lightbox-duration"><i class="fa-regular fa-clock"></i> 03:45</span>
                     </div>
-                    <p id="lightbox-desc">Captured in 4K cinema grade by Soulmate Cinematics By Sonam Singh. Reserve your celebration dates for bespoke coverage.</p>
+                    <p id="lightbox-desc">
+                        Captured in 4K cinema grade by Soulmate Cinematics By Sonam Singh.
+                        Reserve your celebration dates for bespoke coverage.
+                    </p>
                 </div>
                 <a href="../contact/#booking-form" class="btn-reserve-cinema">
                     Reserve Your Cinema Date &rarr;
                 </a>
             </div>
-
         </div>
     </div>
 
     <!-- ================= PHOTO STORY VIEWER (Full-Screen Editorial Lightbox) ================= -->
-    <div class="photo-story-viewer" id="photo-story-viewer" role="dialog" aria-modal="true" aria-labelledby="ps-title" aria-hidden="true">
+    <div class="photo-story-viewer" id="photo-story-viewer" role="dialog" aria-modal="true" aria-labelledby="ps-title"
+        aria-hidden="true">
         <!-- Blurred Ambient Background Layer -->
         <div class="ps-ambient" aria-hidden="true">
-            <img id="ps-ambient-img" src="" alt="" decoding="async">
+            <img id="ps-ambient-img" src="" alt="" decoding="async" />
             <div class="ps-ambient-vignette"></div>
         </div>
 
@@ -193,8 +201,10 @@
             </div>
 
             <div class="ps-controls">
-                <button type="button" class="ps-pill-btn" id="ps-grid-btn" aria-pressed="false" aria-label="Toggle thumbnail grid">
-                    <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <button type="button" class="ps-pill-btn" id="ps-grid-btn" aria-pressed="false"
+                    aria-label="Toggle thumbnail grid">
+                    <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                         <rect x="3" y="3" width="7" height="7" rx="1"></rect>
                         <rect x="14" y="3" width="7" height="7" rx="1"></rect>
                         <rect x="14" y="14" width="7" height="7" rx="1"></rect>
@@ -203,24 +213,32 @@
                     <span>Grid</span>
                 </button>
 
-                <button type="button" class="ps-icon-btn" id="ps-play-btn" aria-pressed="false" aria-label="Play slideshow" title="Slideshow">
-                    <svg class="ps-icon-play" viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true">
+                <button type="button" class="ps-icon-btn" id="ps-play-btn" aria-pressed="false"
+                    aria-label="Play slideshow" title="Slideshow">
+                    <svg class="ps-icon-play" viewBox="0 0 24 24" width="13" height="13" fill="currentColor"
+                        aria-hidden="true">
                         <polygon points="7 5 19 12 7 19 7 5"></polygon>
                     </svg>
-                    <svg class="ps-icon-pause" viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true">
+                    <svg class="ps-icon-pause" viewBox="0 0 24 24" width="13" height="13" fill="currentColor"
+                        aria-hidden="true">
                         <rect x="6" y="5" width="4" height="14" rx="1"></rect>
                         <rect x="14" y="5" width="4" height="14" rx="1"></rect>
                     </svg>
                 </button>
 
-                <button type="button" class="ps-icon-btn" id="ps-fullscreen-btn" aria-pressed="false" aria-label="Toggle fullscreen" title="Fullscreen">
-                    <svg class="ps-icon-expand" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <button type="button" class="ps-icon-btn" id="ps-fullscreen-btn" aria-pressed="false"
+                    aria-label="Toggle fullscreen" title="Fullscreen">
+                    <svg class="ps-icon-expand" viewBox="0 0 24 24" width="13" height="13" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true">
                         <polyline points="15 3 21 3 21 9"></polyline>
                         <polyline points="9 21 3 21 3 15"></polyline>
                         <line x1="21" y1="3" x2="14" y2="10"></line>
                         <line x1="3" y1="21" x2="10" y2="14"></line>
                     </svg>
-                    <svg class="ps-icon-compress" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <svg class="ps-icon-compress" viewBox="0 0 24 24" width="13" height="13" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true">
                         <polyline points="4 14 10 14 10 20"></polyline>
                         <polyline points="20 10 14 10 14 4"></polyline>
                         <line x1="14" y1="10" x2="21" y2="3"></line>
@@ -235,17 +253,19 @@
         <!-- Main Viewing Stage -->
         <div class="ps-stage" id="ps-stage">
             <button type="button" class="ps-nav-btn ps-nav-btn--prev" id="ps-prev" aria-label="Previous photo">
-                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <polyline points="15 18 9 12 15 6"></polyline>
                 </svg>
             </button>
 
             <div class="ps-media-frame" id="ps-media-frame">
-                <img id="ps-main-img" src="" alt="" decoding="async">
+                <img id="ps-main-img" src="" alt="" decoding="async" />
             </div>
 
             <button type="button" class="ps-nav-btn ps-nav-btn--next" id="ps-next" aria-label="Next photo">
-                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <polyline points="9 18 15 12 9 6"></polyline>
                 </svg>
             </button>
@@ -266,15 +286,18 @@
         <div class="footer-cta">
             <div class="container footer-cta-inner">
                 <div class="cta-text">
-                    <span class="cta-eyebrow"><i class="fa-solid fa-star"></i> Crafting Timeless Love Stories Since
-                        2016</span>
+                    <span class="cta-eyebrow"><i class="fa-solid fa-star"></i> Crafting Timeless Love Stories
+                        Since 2016</span>
                     <h2>Let's Begin Your Story</h2>
-                    <p>Accepting limited wedding and cinema commissions across Bihar, Jharkhand &amp; destination
-                        celebrations nationwide.</p>
+                    <p>
+                        Accepting limited wedding and cinema commissions across Bihar,
+                        Jharkhand &amp; destination celebrations nationwide.
+                    </p>
                 </div>
                 <div class="cta-actions">
                     <a href="../contact/#booking-form" class="btn-gold">Reserve Your Date &rarr;</a>
-                    <a href="https://wa.me/918409457513?text=Hi%20Soulmate%20Cinematics,%20I%20would%20like%20to%20inquire%20about%20your%20wedding%20packages." target="_blank" rel="noopener" class="btn-outline-light">
+                    <a href="https://wa.me/918409457513?text=Hi%20Soulmate%20Cinematics,%20I%20would%20like%20to%20inquire%20about%20your%20wedding%20packages."
+                        target="_blank" rel="noopener" class="btn-outline-light">
                         <i class="fa-brands fa-whatsapp"></i> WhatsApp Studio
                     </a>
                 </div>
@@ -317,34 +340,44 @@
                 <div class="g-review-right">
                     <div id="footerReviewsTrack" class="g-reviews-track">
                         <div class="footer-review-item">
-                            <p class="g-review-quote">"Museum-grade flushmount albums with Italian leather. Every guest
-                                at our reception was stunned by the photo clarity and candid moments captured by Sonam
-                                Singh."</p>
+                            <p class="g-review-quote">
+                                "Museum-grade flushmount albums with Italian leather. Every
+                                guest at our reception was stunned by the photo clarity and
+                                candid moments captured by Sonam Singh."
+                            </p>
                             <div class="g-review-meta">
                                 <span class="g-reviewer">✨ Aditi &amp; Harsh · Destination Wedding</span>
                                 <span class="g-verified">Verified Google Review · Patna, Bihar</span>
                             </div>
                         </div>
                         <div class="footer-review-item active">
-                            <p class="g-review-quote">"The cinematic wedding film and 3D Canvera album are absolute
-                                masterpieces. Sonam Singh captured the tears and joy of our royal ceremony with pure
-                                perfection."</p>
+                            <p class="g-review-quote">
+                                "The cinematic wedding film and 3D Canvera album are absolute
+                                masterpieces. Sonam Singh captured the tears and joy of our
+                                royal ceremony with pure perfection."
+                            </p>
                             <div class="g-review-meta">
                                 <span class="g-reviewer">✨ Apoorva &amp; Prince · Pre-Wedding &amp; Wedding</span>
                                 <span class="g-verified">Verified Google Review · Patna, Bihar</span>
                             </div>
                         </div>
                         <div class="footer-review-item">
-                            <p class="g-review-quote">"Felt like watching a grand Bollywood cinema starring us! Sony FX3
-                                cinema quality and drone angles are unmatched in Bihar. Highly recommended!"</p>
+                            <p class="g-review-quote">
+                                "Felt like watching a grand Bollywood cinema starring us! Sony
+                                FX3 cinema quality and drone angles are unmatched in Bihar.
+                                Highly recommended!"
+                            </p>
                             <div class="g-review-meta">
                                 <span class="g-reviewer">✨ Neha &amp; Arvind · Royal Wedding</span>
                                 <span class="g-verified">Verified Google Review · Atal Path, Patna</span>
                             </div>
                         </div>
                         <div class="footer-review-item">
-                            <p class="g-review-quote">"Extremely professional, punctual, and passionate. Sonam directed
-                                us with such ease and delivered our 4K film right on time!"</p>
+                            <p class="g-review-quote">
+                                "Extremely professional, punctual, and passionate. Sonam
+                                directed us with such ease and delivered our 4K film right on
+                                time!"
+                            </p>
                             <div class="g-review-meta">
                                 <span class="g-reviewer">✨ Randeep &amp; Chandani · Engagement &amp; Cinema</span>
                                 <span class="g-verified">Verified Google Review · Patna, Bihar</span>
@@ -353,8 +386,12 @@
                     </div>
 
                     <div class="g-nav-btns">
-                        <button type="button" onclick="prevFooterReview()" title="Previous Review">‹</button>
-                        <button type="button" onclick="nextFooterReview()" title="Next Review">›</button>
+                        <button type="button" onclick="prevFooterReview()" title="Previous Review">
+                            ‹
+                        </button>
+                        <button type="button" onclick="nextFooterReview()" title="Next Review">
+                            ›
+                        </button>
                     </div>
                 </div>
             </div>
@@ -364,19 +401,26 @@
         <div class="container footer-main">
             <div class="footer-col footer-brand">
                 <a href="../" aria-label="Soulmate Cinematics Home">
-                    <img src="../assets/logo.svg" alt="Soulmate Cinematics Logo" class="footer-logo" loading="lazy" decoding="async">
+                    <img src="../assets/logo.svg" alt="Soulmate Cinematics Logo" class="footer-logo" loading="lazy"
+                        decoding="async" />
                 </a>
-                <p>Patna's premier luxury wedding cinematography &amp; fine-art photography atelier. Directed by Sonam
-                    Singh with full-frame Sony FX3 cinema rigs, 4K aerial drones, and handcrafted Canvera flushmount
-                    albums.</p>
+                <p>
+                    Patna's premier luxury wedding cinematography &amp; fine-art
+                    photography atelier. Directed by Sonam Singh with full-frame Sony
+                    FX3 cinema rigs, 4K aerial drones, and handcrafted Canvera
+                    flushmount albums.
+                </p>
                 <div class="footer-location-pills">
                     <span><i class="fa-solid fa-medal"></i> 8+ Yrs Legacy</span>
                     <span><i class="fa-solid fa-video"></i> Sony FX3 Cinema</span>
                 </div>
                 <div class="footer-socials">
-                    <a href="https://www.instagram.com/uniqueclick.co" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                    <a href="https://www.youtube.com/@uniqueclick87" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
-                    <a href="https://www.facebook.com/uniqueclick.co/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/uniqueclick.co" target="_blank" rel="noopener"
+                        aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.youtube.com/@uniqueclick87" target="_blank" rel="noopener"
+                        aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="https://www.facebook.com/uniqueclick.co/" target="_blank" rel="noopener"
+                        aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
                     <a href="https://wa.me/918409457513" target="_blank" rel="noopener" aria-label="WhatsApp"><i
                             class="fa-brands fa-whatsapp"></i></a>
                 </div>
@@ -385,27 +429,58 @@
             <div class="footer-col">
                 <h4><i class="fa-solid fa-ring"></i> Services</h4>
                 <ul>
-                    <li><a href="../services/wedding-photography/"><i class="fa-solid fa-film"></i> Wedding Cinema</a></li>
-                    <li><a href="../services/pre-wedding/"><i class="fa-solid fa-camera"></i> Pre-Wedding &amp; Drone</a></li>
-                    <li><a href="../services/maternity-session/"><i class="fa-solid fa-baby"></i> Maternity Session</a></li>
-                    <li><a href="../services/engagement-session/"><i class="fa-regular fa-gem"></i> Engagement Ring</a></li>
-                    <li><a href="../services/anniversary-shoot/"><i class="fa-solid fa-champagne-glasses"></i> Anniversary Shoots</a>
+                    <li>
+                        <a href="../services/wedding-photography/"><i class="fa-solid fa-film"></i> Wedding Cinema</a>
                     </li>
-                    <li><a href="../services/birthday-and-pre-birthday/"><i class="fa-solid fa-cake-candles"></i> Birthday &amp; Pre-B'day</a>
+                    <li>
+                        <a href="../services/pre-wedding/"><i class="fa-solid fa-camera"></i> Pre-Wedding &amp;
+                            Drone</a>
                     </li>
-                    <li><a href="../services/#heirloom-albums"><i class="fa-solid fa-book-open"></i> Canvera 3D Albums</a></li>
+                    <li>
+                        <a href="../services/maternity-session/"><i class="fa-solid fa-baby"></i> Maternity Session</a>
+                    </li>
+                    <li>
+                        <a href="../services/engagement-session/"><i class="fa-regular fa-gem"></i> Engagement Ring</a>
+                    </li>
+                    <li>
+                        <a href="../services/anniversary-shoot/"><i class="fa-solid fa-champagne-glasses"></i>
+                            Anniversary
+                            Shoots</a>
+                    </li>
+                    <li>
+                        <a href="../services/birthday-and-pre-birthday/"><i class="fa-solid fa-cake-candles"></i>
+                            Birthday &amp;
+                            Pre-B'day</a>
+                    </li>
+                    <li>
+                        <a href="../services/#heirloom-albums"><i class="fa-solid fa-book-open"></i> Canvera 3D
+                            Albums</a>
+                    </li>
                 </ul>
             </div>
 
             <div class="footer-col">
                 <h4><i class="fa-solid fa-compass"></i> Navigation</h4>
                 <ul>
-                    <li><a href="../about/"><i class="fa-solid fa-user"></i> About Sonam Singh</a></li>
-                    <li><a href="../portfolio/"><i class="fa-solid fa-images"></i> Curated Portfolio</a></li>
-                    <li><a href="../services/#collections"><i class="fa-solid fa-gem"></i> Investment Tiers</a></li>
-                    <li><a href="../portfolio/?type=albums"><i class="fa-solid fa-book"></i> 3D Albums Showcase</a></li>
-                    <li><a href="../journal/"><i class="fa-solid fa-feather"></i> Journal &amp; Stories</a></li>
-                    <li><a href="../contact/#booking-form"><i class="fa-solid fa-calendar-check"></i> Check Availability</a></li>
+                    <li>
+                        <a href="../about/"><i class="fa-solid fa-user"></i> About Sonam Singh</a>
+                    </li>
+                    <li>
+                        <a href="../portfolio/"><i class="fa-solid fa-images"></i> Curated Portfolio</a>
+                    </li>
+                    <li>
+                        <a href="../services/#collections"><i class="fa-solid fa-gem"></i> Investment Tiers</a>
+                    </li>
+                    <li>
+                        <a href="../portfolio/?type=albums"><i class="fa-solid fa-book"></i> 3D Albums Showcase</a>
+                    </li>
+                    <li>
+                        <a href="../journal/"><i class="fa-solid fa-feather"></i> Journal &amp; Stories</a>
+                    </li>
+                    <li>
+                        <a href="../contact/#booking-form"><i class="fa-solid fa-calendar-check"></i> Check
+                            Availability</a>
+                    </li>
                 </ul>
             </div>
 
@@ -415,21 +490,31 @@
                     <i class="fa-solid fa-location-dot studio-icon"></i>
                     <div>
                         <strong>Patna Main Studio:</strong>
-                        <p>Flat No. 303, House No. 109, 8B, Atal Path, Indrapuri Road No. 10, Near Canara Bank ATM,
-                            Patna – 800024</p>
+                        <p>
+                            Flat No. 303, House No. 109, 8B, Atal Path, Indrapuri Road No.
+                            10, Near Canara Bank ATM, Patna – 800024
+                        </p>
                     </div>
                 </div>
                 <div class="studio-box">
                     <i class="fa-solid fa-location-dot studio-icon"></i>
                     <div>
                         <strong>Motihari Branch:</strong>
-                        <p>Society Complex, Railway Gumti, Near Chandmari, Chandmari, Motihari, Bihar 845401</p>
+                        <p>
+                            Society Complex, Railway Gumti, Near Chandmari, Chandmari,
+                            Motihari, Bihar 845401
+                        </p>
                     </div>
                 </div>
                 <div class="footer-contact-links">
-                    <p><i class="fa-solid fa-phone"></i> <span class="label">Direct Line:</span> <a
-                            href="tel:+918409457513">+91 8409457513</a></p>
-                    <p><i class="fa-solid fa-clock"></i> <span class="label">Hours:</span> Mon – Sun · 9:00 AM – 8:00 PM
+                    <p>
+                        <i class="fa-solid fa-phone"></i>
+                        <span class="label">Direct Line:</span>
+                        <a href="tel:+918409457513">+91 8409457513</a>
+                    </p>
+                    <p>
+                        <i class="fa-solid fa-clock"></i>
+                        <span class="label">Hours:</span> Mon – Sun · 9:00 AM – 8:00 PM
                     </p>
                 </div>
             </div>
@@ -438,8 +523,13 @@
         <!-- Bottom Legal Bar -->
         <div class="footer-bottom">
             <div class="container footer-bottom-inner">
-                <p>&copy; 2026 Soulmate Cinematics By Sonam Singh. | All visual rights reserved.</p>
-                <p class="footer-credit">Website developed and managed by <span>Aadarsh Aaryan</span></p>
+                <p>
+                    &copy; 2026 Soulmate Cinematics By Sonam Singh. | All visual rights
+                    reserved.
+                </p>
+                <p class="footer-credit">
+                    Website developed and managed by <span>Aadarsh Aaryan</span>
+                </p>
                 <div class="footer-bottom-links">
                     <a href="../policies/#terms"><i class="fa-solid fa-file-contract"></i> Terms</a>
                     <a href="../policies/#privacy"><i class="fa-solid fa-lock"></i> Privacy</a>
@@ -453,7 +543,7 @@
     <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
         <div class="mobile-menu-header">
             <a href="../" class="brand-logo" aria-label="Soulmate Cinematics Home">
-                <img src="../assets/logo.svg" alt="Soulmate Cinematics Logo" class="header-logo">
+                <img src="../assets/logo.svg" alt="Soulmate Cinematics Logo" class="header-logo" />
             </a>
             <button class="menu-close-btn" id="btn-menu-close" type="button" aria-label="Close menu">
                 <span></span>
@@ -473,9 +563,12 @@
         </nav>
 
         <div class="mobile-social-links">
-            <a href="https://www.instagram.com/uniqueclick.co" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
-            <a href="https://www.youtube.com/@uniqueclick87" target="_blank" rel="noopener" aria-label="YouTube">YouTube</a>
-            <a href="https://www.facebook.com/uniqueclick.co/" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a>
+            <a href="https://www.instagram.com/uniqueclick.co" target="_blank" rel="noopener"
+                aria-label="Instagram">Instagram</a>
+            <a href="https://www.youtube.com/@uniqueclick87" target="_blank" rel="noopener"
+                aria-label="YouTube">YouTube</a>
+            <a href="https://www.facebook.com/uniqueclick.co/" target="_blank" rel="noopener"
+                aria-label="Facebook">Facebook</a>
         </div>
     </div>
 
