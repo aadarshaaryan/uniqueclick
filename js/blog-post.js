@@ -76,7 +76,7 @@ const safeText = (value) =>
   if (fbShareBtn) {
     fbShareBtn.href = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(window.location.href)}`;
   }
-  const waInquiryUrl = `https://wa.me/918409457513?text=${encodeURIComponent('Hi Sonam Singh, I read "' + articleTitle + '" and would like to check availability.')}`;
+  const waInquiryUrl = `https://wa.me/918409457513?text=${encodeURIComponent('Hi Soulmate Cinematics, I read "' + articleTitle + '" and would like to check availability.')}`;
   if (chatAuthorBtn) chatAuthorBtn.href = waInquiryUrl;
   if (chatCardBtn) chatCardBtn.href = waInquiryUrl;
 

@@ -298,7 +298,7 @@ const PHOTO_STORY_SPECS = [
   [16, 6, "engagement", "Ankita & Piyush", "Engagement - Ankita & Piyush"],
   [17, 12, "engagement", "Aayush & Komal", "Engagement - Aayush & Komal"],
   [18, 6, "wedding", "Bridal Portraits", "Banarasi Bridal & Alta Traditions"],
-  [19, 1, "Editorial Pair", "Golden Hour Couple Silhouette"],
+  [19, 1, "couples", "Editorial Pair", "Golden Hour Couple Silhouette"],
   [20, 4, "couples", "Heritage Walk", "Twilight Courtyard Couple Session"],
   [
     21,
@@ -336,113 +336,14 @@ const ALBUM_SPECS = [
   {
     id: "alb-01",
     category: "wedding",
-    badgeLabel: "Engagement",
-    location: "Arrah, Patna, Bihar",
-    couple: "Chhavi & Rakesh",
-    title: "Chhavi & Rakesh",
-    folder: "../assets/albums/chhavi-rakesh/",
-    slides: ["cover.webp", "spread-1.webp", "spread-2.webp"],
-  },
-  {
-    id: "alb-02",
-    category: "wedding",
-    badgeLabel: "Wedding Album",
-    location: "Hajipur, Patna, Bihar",
-    couple: "Dr. Anamika & Dr. Rahul",
-    title: "Dr. Anamika & Dr. Rahul",
-    folder: "../assets/albums/anamika-rahul/",
-    slides: ["cover.webp", "spread-1.webp", "spread-2.webp"],
-  },
-  {
-    id: "alb-03",
-    category: "wedding",
-    badgeLabel: "Wedding Album",
+    badgeLabel: "Wedding",
     location: "Patna, Bihar",
-    couple: "Krishula & Ollie",
-    title: "Krishula & Ollie (Part-A)",
-    folder: "../assets/albums/krishula-ollie/",
-    slides: ["cover.webp", "spread-1.webp", "spread-2.webp"],
+    couple: "Royal Wedding",
+    title: "Wedding Heirloom Flushmount Album",
+    folder: "../assets/albums/album-01/",
+    slides: ["cover.jpeg", "spread-1.jpeg", "spread-2.jpeg", "spread-3.jpeg", "spread-4.jpeg", "spread-5.jpeg", "spread-6.jpeg", "spread7.jpeg"],
   },
-  {
-    id: "alb-04",
-    category: "wedding",
-    badgeLabel: "Wedding Album",
-    location: "Patna, Bihar",
-    couple: "Kartikey & Nansi",
-    title: "Kartikey & Nansi (Part-B)",
-    folder: "../assets/albums/kartikey-nansi-part-b/",
-    slides: ["cover.webp", "spread-1.webp", "spread-2.webp"],
-  },
-  {
-    id: "alb-05",
-    category: "wedding",
-    badgeLabel: "Wedding Album",
-    location: "Varanasi, UP",
-    couple: "Kartikey & Nansi",
-    title: "Kartikey & Nansi (Part-A)",
-    folder: "../assets/albums/kartikey-nansi-part-a/",
-    slides: ["cover.webp", "spread-1.webp", "spread-2.webp"],
-  },
-  {
-    id: "alb-06",
-    category: "wedding",
-    badgeLabel: "Wedding Album",
-    location: "Siwan, Bihar",
-    couple: "Prince & Apurva",
-    title: "Prince & Apurva",
-    folder: "../assets/albums/prince-apurva/",
-    slides: ["cover.webp", "spread-1.webp", "spread-2.webp"],
-  },
-  {
-    id: "alb-07",
-    category: "wedding",
-    badgeLabel: "Wedding Album",
-    location: "Patna, Bihar",
-    couple: "Jyoti & Satyam",
-    title: "Jyoti & Satyam",
-    folder: "../assets/albums/jyoti-satyam/",
-    slides: ["cover.webp", "spread-1.webp", "spread-2.webp"],
-  },
-  {
-    id: "alb-08",
-    category: "wedding",
-    badgeLabel: "Wedding Album",
-    location: "Patna, Bihar",
-    couple: "Juhi & Gyan",
-    title: "Juhi & Gyan",
-    folder: "../assets/albums/juhi-gyan/",
-    slides: ["cover.webp", "spread-1.webp", "spread-2.webp"],
-  },
-  {
-    id: "alb-09",
-    category: "wedding",
-    badgeLabel: "Wedding Album",
-    location: "Patna, Bihar",
-    couple: "Rashmi & Niraj",
-    title: "Rashmi & Niraj",
-    folder: "../assets/albums/rashmi-niraj/",
-    slides: ["cover.webp", "spread-1.webp", "spread-2.webp"],
-  },
-  {
-    id: "alb-10",
-    category: "wedding",
-    badgeLabel: "Wedding Album",
-    location: "Patna, Bihar",
-    couple: "Prittam & Archana",
-    title: "Prittam & Archana",
-    folder: "../assets/albums/prittam-archana/",
-    slides: ["cover.webp", "spread-1.webp", "spread-2.webp"],
-  },
-  {
-    id: "alb-11",
-    category: "wedding",
-    badgeLabel: "Wedding Album",
-    location: "Patna, Bihar",
-    couple: "Apoorva & Ankit",
-    title: "Apoorva & Ankit",
-    folder: "../assets/albums/apoorva-ankit/",
-    slides: ["cover.webp", "spread-1.webp", "spread-2.webp"],
-  },
+
 ];
 
 const ALBUM_ITEMS = ALBUM_SPECS.map((spec) => ({
@@ -713,7 +614,7 @@ function openLightbox(itemId) {
   if (lightboxDesc) {
     lightboxDesc.textContent =
       item.description ||
-      "Captured in 4K cinema grade by Soulmate Cinematics By Sonam Singh. Reserve your celebration dates for bespoke coverage.";
+      "Captured in 4K cinema grade by Soulmate Cinematics. Reserve your celebration dates for bespoke coverage.";
   }
 
   const ytId = (item.youtubeId || "").trim();

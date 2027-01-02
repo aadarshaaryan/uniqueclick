@@ -1,62 +1,14 @@
-// ================= 11 VIDEOS PLAYLIST =================
-// Add `src` per entry below when adding separate video files (defaults to "assets/home_page/video1.mp4")
-const videos = [
-    {
-        category: "Destination Royal Wedding",
-        title: "Prince & Apurva",
-        desc: "An opulent celebration of royal grandeur, rich heritage, and timeless romance."
-    },
-    {
-        category: "Palace Heritage Film",
-        title: "Aarav & Meera",
-        desc: "Golden hour vows beneath grand sandstone arches and shimmering candlelight."
-    },
-    {
-        category: "Intimate Garden Wedding",
-        title: "Rohan & Ananya",
-        desc: "Soft florals, heartfelt laughter, and a serene evening surrounded by loved ones."
-    },
-    {
-        category: "Grand Reception Cinema",
-        title: "Vikram & Sneha",
-        desc: "A dazzling night of music, elegance, and unforgettable celebration."
-    },
-    {
-        category: "Traditional Bihari Wedding",
-        title: "Aditya & Priya",
-        desc: "Vibrant rituals, soulful traditions, and pure family warmth captured in 4K."
-    },
-    {
-        category: "Pre-Wedding Love Story",
-        title: "Karan & Ishita",
-        desc: "A poetic journey across misty hills and timeless architectural frames."
-    },
-    {
-        category: "Luxury Resort Celebration",
-        title: "Siddharth & Kavya",
-        desc: "Sun-drenched haldi hues transitioning into a glamorous starry cocktail night."
-    },
-    {
-        category: "Royal Baraat & Pheras",
-        title: "Dev & Rhea",
-        desc: "Energetic processions, sacred vows, and breathtaking bridal portraits."
-    },
-    {
-        category: "Cinematic Sangeet Night",
-        title: "Nikhil & Tanvi",
-        desc: "Choreographed magic, sparkling lights, and joyous beats that echoed all night."
-    },
-    {
-        category: "Heritage Haveli Wedding",
-        title: "Arjun & Kriti",
-        desc: "Classic elegance blended seamlessly with contemporary cinematic storytelling."
-    },
-    {
-        category: "Destination Sunset Vows",
-        title: "Manish & Shreya",
-        desc: "Two souls uniting under a painted twilight sky in a truly magical setting."
-    }
-].map((video) => ({ src: "assets/home_page/video1.mp4", ...video }));
+const STUDIO_COPY = {
+    category: "BEHIND THE LENS",
+    title: "The Art of Capturing Moments",
+    desc: "Every photograph tells a story. Through our lens, we turn fleeting moments into timeless memories, capturing emotions, beauty, and stories that deserve to be remembered."
+};
+
+// ================= 8 HOMEPAGE CINEMA VIDEOS =================
+const videos = Array.from(
+    { length: 8 },
+    (_, index) => `assets/home_page/web/video${index + 1}.mp4`
+);
 
 // DOM Elements
 const body = document.body;
@@ -64,7 +16,6 @@ const videoEl = document.getElementById('bg-video');
 const videoFade = document.getElementById('video-fade');
 const introScreen = document.getElementById('intro-screen');
 const mainUI = document.getElementById('main-ui');
-const detailsBox = document.getElementById('video-details');
 const catEl = document.getElementById('detail-category');
 const titleEl = document.getElementById('detail-title');
 const descEl = document.getElementById('detail-desc');
@@ -76,6 +27,10 @@ const btnNext = document.getElementById('btn-next');
 const mobileMenu = document.getElementById('mobile-menu');
 const btnMenuOpen = document.getElementById('btn-menu-open');
 const btnMenuClose = document.getElementById('btn-menu-close');
+
+if (catEl) catEl.textContent = STUDIO_COPY.category;
+if (titleEl) titleEl.textContent = STUDIO_COPY.title;
+if (descEl) descEl.textContent = STUDIO_COPY.desc;
 
 // Pick a RANDOM video on initial load
 let currentIndex = Math.floor(Math.random() * videos.length);
@@ -89,15 +44,11 @@ function formatCounter(index) {
 }
 
 function applyVideoData(index, keepAudioState = true) {
-    const item = videos[index];
     const wasMuted = videoEl.muted;
 
-    catEl.textContent = item.category;
-    titleEl.textContent = item.title;
-    descEl.textContent = item.desc;
     counterEl.textContent = formatCounter(index);
 
-    videoEl.src = item.src;
+    videoEl.src = videos[index];
     videoEl.load();
     if (keepAudioState) videoEl.muted = wasMuted;
     videoEl.play().catch(() => {
@@ -114,9 +65,8 @@ function loadVideo(index, keepAudioState = true, animate = true) {
     if (isTransitioning) return;
     isTransitioning = true;
 
-    // Fade screen and text smoothly to black
+    // Fade video smoothly to black while keeping the studio copy anchored
     videoFade.classList.add('active');
-    detailsBox.classList.add('fade-out');
 
     setTimeout(() => {
         let revealed = false;
@@ -128,7 +78,6 @@ function loadVideo(index, keepAudioState = true, animate = true) {
             clearTimeout(fallbackTimer);
 
             videoFade.classList.remove('active');
-            detailsBox.classList.remove('fade-out');
 
             setTimeout(() => {
                 isTransitioning = false;

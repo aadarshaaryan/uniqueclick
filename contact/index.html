@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Contact &amp; Booking Inquiry | Soulmate Cinematics By Sonam Singh</title>
+  <title>Contact &amp; Booking Inquiry | Soulmate Cinematics</title>
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -27,7 +27,7 @@
   <!-- ================= NAVBAR (Transparent -> Black on Scroll) ================= -->
   <header id="navbar">
     <a href="../" class="brand-logo" aria-label="Soulmate Cinematics Home">
-      <img src="../assets/logo.svg" alt="Soulmate Cinematics Logo" class="header-logo">
+      <!-- LOGO_SLOT: header-logo (../assets/logo.svg) class="header-logo" -->
     </a>
 
     <nav aria-label="Primary Navigation">
@@ -43,9 +43,9 @@
 
     <div class="nav-right">
       <div class="social-icons">
-        <a href="https://www.facebook.com/uniqueclick.co/" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-        <a href="https://www.instagram.com/uniqueclick.co" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-        <a href="https://www.youtube.com/@uniqueclick87" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        <a href="https://www.facebook.com/p/Soulmate-Cinematics-61572354543422/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/soulmatecinematics/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.youtube.com/@soulmatecinematics" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
         <a href="https://wa.me/918409457513" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
       </div>
       <a href="../contact/" class="book-btn">Book Date</a>
@@ -84,15 +84,16 @@
         <div class="contact-card studio-info-card">
           <span class="card-eyebrow">Flagship Atelier</span>
           <h2>Soulmate Cinematics Studio</h2>
-          <p class="card-sub">A sanctuary of visual craftsmanship on Atal Path.</p>
+          <p class="card-sub">A sanctuary of visual craftsmanship in Chandmari, Motihari &amp; Patna, Bihar.</p>
 
           <ul class="info-list">
             <li>
               <span class="info-icon"><i class="fa-solid fa-location-dot"></i></span>
               <div>
-                <strong>Address:</strong>
-                <p>Flat No. 303, House No. 109, 8B, Atal Path, Indrapuri Road No. 10, Near Canara Bank ATM, Patna, Bihar
-                  – 800024</p>
+                <strong>Motihari Branch:</strong>
+                <p>Society Complex, Railway Gumti, Near Chandmari, Chandmari, Motihari, Bihar 845401</p>
+                <strong style="display:block;margin-top:8px;">Patna Branch:</strong>
+                <p>Patna, Bihar</p>
               </div>
             </li>
             <li>
@@ -128,7 +129,7 @@
               <span class="stat-label">Royal Celebrations</span>
             </div>
             <div class="stat-box">
-              <span class="stat-num gold">4.6 <i class="fa-solid fa-star"></i></span>
+              <span class="stat-num gold">4.8 <i class="fa-solid fa-star"></i></span>
               <span class="stat-label">Google Client Rating</span>
             </div>
           </div>
@@ -138,25 +139,25 @@
         <div class="contact-card form-card">
           <span class="card-eyebrow">Availability Inquiry</span>
           <h2>Check Availability &amp; Reserve Your Date</h2>
-          <p class="card-sub">Share your celebration dates, venue, and vision with lead cinematographer Sonam Singh.</p>
+          <p class="card-sub">Share your celebration dates, venue, and vision with our lead cinematographer.</p>
 
           <!-- Form -->
           <form id="contactForm" class="booking-form">
             <div class="form-row">
               <div class="form-group">
                 <label for="fullName">Your Full Name *</label>
-                <input type="text" id="fullName" name="fullName" placeholder="e.g. Ananya Sharma" required>
+                <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
               </div>
               <div class="form-group">
                 <label for="phone">Phone Number (WhatsApp) *</label>
-                <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" required>
+                <input type="tel" id="phone" name="phone" placeholder="Enter your WhatsApp number" required>
               </div>
             </div>
 
             <div class="form-row">
               <div class="form-group">
                 <label for="email">Email Address</label>
-                <input type="email" id="email" name="email" placeholder="ananya@example.com">
+                <input type="email" id="email" name="email" placeholder="Enter your email address">
               </div>
               <div class="form-group">
                 <label for="service">Celebration Type *</label>
@@ -183,14 +184,14 @@
               </div>
               <div class="form-group">
                 <label for="venue">Venue / City</label>
-                <input type="text" id="venue" name="venue" placeholder="e.g. Hotel Maurya, Patna / Destination">
+                <input type="text" id="venue" name="venue" placeholder="Enter venue or city">
               </div>
             </div>
 
             <div class="form-group">
               <label for="message">Vision &amp; Special Requests</label>
               <textarea id="message" name="message" rows="4"
-                placeholder="Tell us about your love story, functions, or specific moments you want captured..."></textarea>
+                placeholder="Share your celebration details, functions, or special requests..."></textarea>
             </div>
 
             <button type="submit" class="btn-submit-gold">✦ CHECK DATE AVAILABILITY &rarr;</button>
@@ -206,7 +207,7 @@
             <span class="success-eyebrow">Inquiry Received &amp; Dispatched</span>
             <h3 class="success-title">THANK YOU, <span id="successUserName">GUEST</span>!</h3>
             <p class="success-desc">
-              Your inquiry has been safely registered in our system. You are now connecting directly with Sonam Singh on
+              Your inquiry has been safely registered in our system. You are now connecting directly with Soulmate Cinematics on
               WhatsApp.
             </p>
             <a id="successWaBtn" href="https://wa.me/918409457513" target="_blank" rel="noopener" class="btn-wa-green">
@@ -222,16 +223,16 @@
         <div class="map-card-header">
           <div>
             <span class="card-eyebrow">LOCATION &amp; DIRECTIONS</span>
-            <h3>Visit Soulmate Cinematics Atelier on Atal Path</h3>
+            <h3>Visit Soulmate Cinematics in Chandmari, Motihari</h3>
           </div>
-          <a href="https://maps.google.com/?q=Soulmate+Cinematics+By+Sonam+Singh+Patna" target="_blank" rel="noopener"
+          <a href="https://www.google.com/maps/place/SOULMATE+CINEMATICS/@26.6538196,84.9007784,784m/data=!3m2!1e3!4b1!4m6!3m5!1s0x399339cc1684fd37:0x7ac4002094d15c70!8m2!3d26.6538196!4d84.9007784!16s%2Fg%2F11x0q6h5c0?authuser=0&hl=en&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener"
             class="map-ext-link">
             <i class="fa-solid fa-diamond-turn-right"></i> Open in Google Maps &nearr;
           </a>
         </div>
         <div class="map-embed-wrap">
           <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3428.805419141718!2d85.09918157539573!3d25.623677977438906!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39ed57876aabbde5%3A0x6ab3ea5524170f4d!2sSoulmate%20Cinematics%20By%20Sonam%20Singh!5e1!3m2!1sen!2sin!4v1798044811097!5m2!1sen!2sin"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3565.8!2d84.9007784!3d26.6538196!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399339cc1684fd37%3A0x7ac4002094d15c70!2sSOULMATE%20CINEMATICS!5e0!3m2!1sen!2sin"
             width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
             referrerpolicy="strict-origin-when-cross-origin"></iframe>
         </div>
@@ -252,14 +253,14 @@
         <div class="exp-card">
           <span class="exp-num">01.</span>
           <h3>Consultation &amp; Vision Alignment</h3>
-          <p>We review your dates, ceremony flow, and aesthetic preferences over coffee at our Atal Path atelier or via
+          <p>We review your dates, ceremony flow, and aesthetic preferences over coffee at our Chandmari, Motihari studio or via
             private video call.</p>
         </div>
 
         <div class="exp-card">
           <span class="exp-num">02.</span>
           <h3>Crew Allocation &amp; Shoot Day</h3>
-          <p>Sonam Singh and our master cinematographers deploy with Sony FX3 full-frame cinema rigs, G-Master optics,
+          <p>Our master cinematographers deploy with Sony FX3 full-frame cinema rigs, G-Master optics,
             and 4K aerial drones.</p>
         </div>
 
@@ -303,7 +304,7 @@
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer">
-            <p>Because we limit the number of weddings per auspicious date to ensure Sonam Singh’s personal artistic
+            <p>Because we limit the number of weddings per auspicious date to ensure our studio’s personal artistic
               supervision, auspicious dates often book 3 to 6 months in advance. We recommend checking availability as
               soon as your venue is finalized.</p>
           </div>
@@ -360,7 +361,7 @@
     <div class="container">
       <div class="google-rating-bar">
         <div class="g-rating-left">
-          <a href="https://maps.google.com/?q=Soulmate+Cinematics+By+Sonam+Singh+Patna" target="_blank" rel="noopener"
+          <a href="https://www.google.com/maps/place/SOULMATE+CINEMATICS/@26.6538196,84.9007784,784m/data=!3m2!1e3!4b1!4m6!3m5!1s0x399339cc1684fd37:0x7ac4002094d15c70!8m2!3d26.6538196!4d84.9007784!16s%2Fg%2F11x0q6h5c0?authuser=0&hl=en&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener"
             class="g-badge" title="View Official Google Business Profile">
             <svg viewBox="0 0 24 24" width="24" height="24">
               <path fill="#4285F4"
@@ -379,10 +380,10 @@
           </a>
           <div>
             <div class="g-score-line">
-              <span class="g-score">4.6</span>
+              <span class="g-score">4.8</span>
               <div class="g-stars">★★★★★</div>
             </div>
-            <a href="https://maps.google.com/?q=Soulmate+Cinematics+By+Sonam+Singh+Patna" target="_blank" rel="noopener"
+            <a href="https://www.google.com/maps/place/SOULMATE+CINEMATICS/@26.6538196,84.9007784,784m/data=!3m2!1e3!4b1!4m6!3m5!1s0x399339cc1684fd37:0x7ac4002094d15c70!8m2!3d26.6538196!4d84.9007784!16s%2Fg%2F11x0q6h5c0?authuser=0&hl=en&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener"
               class="g-count">
               Google Verified Reviews (500+ Couples) ↗
             </a>
@@ -393,7 +394,7 @@
           <div id="footerReviewsTrack" class="g-reviews-track">
             <div class="footer-review-item">
               <p class="g-review-quote">"Museum-grade flushmount albums with Italian leather. Every guest at our
-                reception was stunned by the photo clarity and candid moments captured by Sonam Singh."</p>
+                reception was stunned by the photo clarity and candid moments captured by Soulmate Cinematics."</p>
               <div class="g-review-meta">
                 <span class="g-reviewer">✨ Aditi &amp; Harsh · Destination Wedding</span>
                 <span class="g-verified">Verified Google Review · Patna, Bihar</span>
@@ -401,7 +402,7 @@
             </div>
             <div class="footer-review-item active">
               <p class="g-review-quote">"The cinematic wedding film and 3D Canvera album are absolute masterpieces.
-                Sonam Singh captured the tears and joy of our royal ceremony with pure perfection."</p>
+                Soulmate Cinematics captured the tears and joy of our royal ceremony with pure perfection."</p>
               <div class="g-review-meta">
                 <span class="g-reviewer">✨ Apoorva &amp; Prince · Pre-Wedding &amp; Wedding</span>
                 <span class="g-verified">Verified Google Review · Patna, Bihar</span>
@@ -412,11 +413,11 @@
                 quality and drone angles are unmatched in Bihar. Highly recommended!"</p>
               <div class="g-review-meta">
                 <span class="g-reviewer">✨ Neha &amp; Arvind · Royal Wedding</span>
-                <span class="g-verified">Verified Google Review · Atal Path, Patna</span>
+                <span class="g-verified">Verified Google Review · Motihari & Patna</span>
               </div>
             </div>
             <div class="footer-review-item">
-              <p class="g-review-quote">"Extremely professional, punctual, and passionate. Sonam directed us with such
+              <p class="g-review-quote">"Extremely professional, punctual, and passionate. The team directed us with such
                 ease and delivered our 4K film right on time!"</p>
               <div class="g-review-meta">
                 <span class="g-reviewer">✨ Randeep &amp; Chandani · Engagement &amp; Cinema</span>
@@ -437,18 +438,18 @@
     <div class="container footer-main">
       <div class="footer-col footer-brand">
         <a href="../" aria-label="Soulmate Cinematics Home">
-          <img src="../assets/logo.svg" alt="Soulmate Cinematics Logo" class="footer-logo" loading="lazy" decoding="async">
+          <!-- LOGO_SLOT: footer-logo (../assets/logo.svg) class="footer-logo" -->
         </a>
-        <p>Patna's premier luxury wedding cinematography &amp; fine-art photography atelier. Directed by Sonam Singh
+        <p>Patna's premier luxury wedding cinematography &amp; fine-art photography atelier. Directed by Soulmate Cinematics
           with full-frame Sony FX3 cinema rigs, 4K aerial drones, and handcrafted Canvera flushmount albums.</p>
         <div class="footer-location-pills">
           <span><i class="fa-solid fa-medal"></i> 8+ Yrs Legacy</span>
           <span><i class="fa-solid fa-video"></i> Sony FX3 Cinema</span>
         </div>
         <div class="footer-socials">
-          <a href="https://www.instagram.com/uniqueclick.co" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-          <a href="https://www.youtube.com/@uniqueclick87" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
-          <a href="https://www.facebook.com/uniqueclick.co/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://www.facebook.com/p/Soulmate-Cinematics-61572354543422/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/soulmatecinematics/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.youtube.com/@soulmatecinematics" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
           <a href="https://wa.me/918409457513" target="_blank" rel="noopener" aria-label="WhatsApp"><i
               class="fa-brands fa-whatsapp"></i></a>
         </div>
@@ -470,7 +471,7 @@
       <div class="footer-col">
         <h4><i class="fa-solid fa-compass"></i> Navigation</h4>
         <ul>
-          <li><a href="../about/"><i class="fa-solid fa-user"></i> About Sonam Singh</a></li>
+          <li><a href="../about/"><i class="fa-solid fa-user"></i> About Our Studio</a></li>
           <li><a href="../portfolio/"><i class="fa-solid fa-images"></i> Curated Portfolio</a></li>
           <li><a href="../services/#collections"><i class="fa-solid fa-gem"></i> Investment Tiers</a></li>
           <li><a href="../portfolio/?type=albums"><i class="fa-solid fa-book"></i> 3D Albums Showcase</a></li>
@@ -484,16 +485,15 @@
         <div class="studio-box">
           <i class="fa-solid fa-location-dot studio-icon"></i>
           <div>
-            <strong>Patna Main Studio:</strong>
-            <p>Flat No. 303, House No. 109, 8B, Atal Path, Indrapuri Road No. 10, Near Canara Bank ATM, Patna – 800024
-            </p>
+            <strong>Motihari Branch:</strong>
+            <p>Society Complex, Railway Gumti, Near Chandmari, Chandmari, Motihari, Bihar 845401</p>
           </div>
         </div>
         <div class="studio-box">
           <i class="fa-solid fa-location-dot studio-icon"></i>
           <div>
-            <strong>Motihari Branch:</strong>
-            <p>Society Complex, Railway Gumti, Near Chandmari, Chandmari, Motihari, Bihar 845401</p>
+            <strong>Patna Branch:</strong>
+            <p>Patna, Bihar</p>
           </div>
         </div>
         <div class="footer-contact-links">
@@ -506,7 +506,7 @@
     <!-- Bottom Legal Bar -->
     <div class="footer-bottom">
       <div class="container footer-bottom-inner">
-        <p>&copy; 2026 Soulmate Cinematics By Sonam Singh. | All visual rights reserved.</p>
+        <p>&copy; 2026 Soulmate Cinematics. | All visual rights reserved.</p>
         <p class="footer-credit">Website developed and managed by <span>Aadarsh Aaryan</span></p>
         <div class="footer-bottom-links">
           <a href="../policies/#terms"><i class="fa-solid fa-file-contract"></i> Terms</a>
@@ -521,7 +521,7 @@
   <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
     <div class="mobile-menu-header">
       <a href="../" class="brand-logo" aria-label="Soulmate Cinematics Home">
-        <img src="../assets/logo.svg" alt="Soulmate Cinematics Logo" class="header-logo">
+        <!-- LOGO_SLOT: mobile-logo (../assets/logo.svg) class="header-logo" -->
       </a>
       <button class="menu-close-btn" id="btn-menu-close" type="button" aria-label="Close menu">
         <span></span>
@@ -541,9 +541,9 @@
     </nav>
 
     <div class="mobile-social-links">
-      <a href="https://www.instagram.com/uniqueclick.co" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
-      <a href="https://www.youtube.com/@uniqueclick87" target="_blank" rel="noopener" aria-label="YouTube">YouTube</a>
-      <a href="https://www.facebook.com/uniqueclick.co/" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a>
+      <a href="https://www.instagram.com/soulmatecinematics/" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+      <a href="https://www.youtube.com/@soulmatecinematics" target="_blank" rel="noopener" aria-label="YouTube">YouTube</a>
+      <a href="https://www.facebook.com/p/Soulmate-Cinematics-61572354543422/" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a>
     </div>
   </div>
 

@@ -72,7 +72,7 @@ const SERVICE_DETAILS = {
     heroImage: '../../assets/service-wedding.webp',
     portfolioCategory: 'wedding',
     visionP1: 'Comprehensive multi-day wedding coverage capturing sacred rituals, unguarded tears, joyful laughter, and the grandeur of every celebration.',
-    visionP2: 'Directed by Sonam Singh with dual-body Sony FX3 cinema rigs, G-Master prime optics, 4K drones, and museum-grade Canvera flushmount albums.',
+    visionP2: 'Shot with dual-body Sony FX3 cinema rigs, G-Master prime optics, 4K drones, and museum-grade Canvera flushmount albums.',
     stats: [
       { value: 'Sony FX3', label: 'Dual-Body Cinema' },
       { value: 'Canvera', label: 'Flushmount Album' },
@@ -532,7 +532,7 @@ function renderServiceDetail() {
         <a href="${portfolioUrl}" class="sd-feature-card">
           <img src="${data.heroImage}" alt="${data.title}" loading="lazy" decoding="async">
           <div class="sd-feature-overlay">
-            <span class="sd-feature-eyebrow">Sonam Singh Atelier</span>
+            <span class="sd-feature-eyebrow">Soulmate Cinematics Atelier</span>
             <h2 class="sd-feature-title">${data.title}</h2>
             <span class="sd-feature-link">Browse ${data.shortLabel} Real Gallery &nearr;</span>
           </div>
@@ -587,14 +587,15 @@ function renderServiceDetail() {
       <div class="container">
         <span class="sub-tag">Dates For The Upcoming Season Are Filling Fast</span>
         <h2>Ready to Plan Your ${data.title}?</h2>
-        <p>Sonam Singh accepts a limited number of commissions each season to ensure unparalleled artistic focus on every film and album. Contact us directly to reserve your dates.</p>
+        <p>Soulmate Cinematics accepts a limited number of commissions each season to ensure unparalleled artistic focus on every film and album. Contact us directly to reserve your dates.</p>
         <div class="sd-cta-actions">
           <a href="${bookingUrl}" class="sd-btn sd-btn--gold">Check Date Availability &amp; Quote &rarr;</a>
           <a href="${portfolioUrl}" class="sd-btn sd-btn--glass">View Portfolio Gallery &nearr;</a>
           <a href="${waUrl}" target="_blank" rel="noopener" class="sd-btn sd-btn--wa"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
         </div>
         <div class="sd-cta-meta">
-          <span>✦ Flagship Studio: Atal Path, Indrapuri Rd. No. 10, Patna</span>
+          <span>✦ Motihari Branch: Society Complex, Railway Gumti, Near Chandmari, Chandmari, Motihari, Bihar 845401</span>
+          <span>✦ Patna Branch: Patna, Bihar</span>
           <span>✦ Direct Line: +91 8409457513</span>
           <span>✦ Pan-India Destination Travel</span>
         </div>

@@ -1,0 +1,2 @@
+# Ignore unoptimized raw homepage originals (served from assets/home_page/web/)
+/assets/home_page/*.mp4

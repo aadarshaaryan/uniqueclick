@@ -83,12 +83,25 @@ body.modal-open {
   left: 0;
   width: 100%;
   padding: 22px 48px;
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
   align-items: center;
-  justify-content: space-between;
+  gap: 16px;
   z-index: 1000;
   background: transparent;
   transition: background-color 0.35s ease, padding 0.35s ease, box-shadow 0.35s ease;
+}
+
+#navbar .brand-logo {
+  justify-self: start;
+}
+
+#navbar nav {
+  justify-self: center;
+}
+
+#navbar .nav-right {
+  justify-self: end;
 }
 
 #navbar.scrolled {
@@ -439,9 +452,49 @@ body.modal-open {
 }
 
 /* ================= SHARED RESPONSIVE NAV & HERO ================= */
-@media (max-width: 900px) {
+@media (max-width: 1180px) and (min-width: 1024px) {
   #navbar,
   #navbar.scrolled {
+    padding-left: 24px;
+    padding-right: 24px;
+    gap: 12px;
+  }
+
+  #navbar nav ul {
+    gap: 16px;
+  }
+
+  #navbar nav a {
+    font-size: 0.66rem;
+    letter-spacing: 0.1em;
+  }
+
+  #navbar .nav-right {
+    gap: 10px;
+  }
+
+  #navbar .social-icons {
+    gap: 6px;
+  }
+
+  #navbar .social-icons a {
+    width: 28px;
+    height: 28px;
+    font-size: 0.66rem;
+  }
+
+  #navbar .book-btn {
+    padding: 7px 14px;
+    font-size: 0.62rem;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 1023px) {
+  #navbar,
+  #navbar.scrolled {
+    display: flex;
+    justify-content: space-between;
     padding: 16px 24px;
   }
 
@@ -470,7 +523,9 @@ body.modal-open {
   }
 
   .hero-content {
-    padding: 72px 16px 18px;
+    position: relative;
+    min-height: 300px;
+    padding: 72px 16px 20px;
   }
 
   .hero-content p {

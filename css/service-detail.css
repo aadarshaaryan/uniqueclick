@@ -612,6 +612,10 @@ body {
     max-height: none;
   }
 
+  .sd-hero .hero-content {
+    min-height: 360px;
+  }
+
   .sd-vision,
   .sd-pricing,
   .sd-stories,
